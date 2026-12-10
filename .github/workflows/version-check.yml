@@ -2,7 +2,9 @@ name: Version check
 
 on:
   schedule:
-    - cron: '17 */3 * * *'        # every 3 hours: 00:17, 03:17, ... UTC (odd minute: top of the hour is the busiest)
+    # Times are UTC. In UTC+2: Mon-Fri every 3 h from 06:00 to 18:00, all other time every 6 h.
+    - cron: '0 4,10,16,22 * * *'  # every day: 00:00, 06:00, 12:00, 18:00 (UTC+2)
+    - cron: '0 7,13 * * 1-5'      # Mon-Fri also: 09:00, 15:00 (UTC+2)
   workflow_dispatch:
     inputs:
       include:
