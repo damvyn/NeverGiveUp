@@ -1,0 +1,99 @@
+name: Version check
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'        # every 6 hours (odd minute: top of the hour is the busiest)
+  workflow_dispatch:
+    inputs:
+      include:
+        description: 'Packagers to test (comma-separated patterns, empty = all)'
+        required: false
+        default: ''
+  issues:
+    types: [closed]               # closing a new-version issue = "packaged": state is updated right away
+
+permissions:
+  contents: write                 # commit state/versions.json
+  issues: write                   # open / update / close issues
+
+# One run at a time: every run reads and writes state/versions.json.
+# A run waiting in the queue may be replaced by a newer one; that is fine, every run does the full job.
+concurrency:
+  group: version-state
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: >-
+      github.event_name != 'issues' ||
+      contains(github.event.issue.labels.*.name, 'new-version') ||
+      contains(github.event.issue.labels.*.name, 'broken')
+    runs-on: windows-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout NeverGiveUp
+        uses: actions/checkout@v4
+
+      - name: Check configuration
+        shell: pwsh
+        env:
+          PACKAGERS_REPO: ${{ secrets.PACKAGERS_REPO }}
+          PACKAGERS_DEPLOY_KEY: ${{ secrets.PACKAGERS_DEPLOY_KEY }}
+        run: |
+          if (-not $env:PACKAGERS_REPO) { throw 'Repository secret PACKAGERS_REPO (owner/name of the packager repo) is not set' }
+          if (-not $env:PACKAGERS_DEPLOY_KEY) { throw 'Repository secret PACKAGERS_DEPLOY_KEY is not set' }
+
+      - name: Checkout packagers (private repo, read-only deploy key)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.PACKAGERS_REPO }}   # secret: masked in the public logs
+          ssh-key: ${{ secrets.PACKAGERS_DEPLOY_KEY }}
+          path: packagers
+          persist-credentials: false
+
+      - name: Run packagers (version + download link, nothing is uploaded)
+        shell: powershell           # packagers target Windows PowerShell 5.1
+        env:
+          GH_API_TOKEN: ${{ github.token }}   # added to the packagers' api.github.com calls
+          INCLUDE: ${{ github.event.inputs.include }}
+        run: |
+          $params = @{ Path = 'packagers'; OutputPath = 'results.json'; TimeoutSec = 600 }
+          if ($env:INCLUDE) { $params.Include = $env:INCLUDE -split '\s*,\s*' }
+          & .\scripts\Invoke-PackageConnectionTest.ps1 @params
+          if (-not (Test-Path results.json)) { throw 'No results produced' }
+          exit 0                    # failing packagers are reported as issues, not as a failed run
+
+      - name: Update state and issues
+        if: github.event.inputs.include == ''
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/Update-VersionState.ps1 -ResultsPath results.json -StatePath state/versions.json -BrokenAfter ${{ vars.BROKEN_AFTER || 2 }}
+
+      - name: Commit state
+        if: github.event.inputs.include == ''
+        shell: pwsh
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/versions.json
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m "State: $(Get-Date -AsUTC -Format 'yyyy-MM-dd HH:mm') UTC"
+          }
+          else {
+            # GitHub disables scheduled workflows of public repos after 60 days without activity
+            $last = [datetime](git log -1 --format=%cI)
+            if ((Get-Date) - $last -gt [timespan]::FromDays(45)) { git commit --allow-empty -m 'Keep-alive' }
+          }
+          git push
+          exit $LASTEXITCODE
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results.json
+          retention-days: 30
+          if-no-files-found: ignore
