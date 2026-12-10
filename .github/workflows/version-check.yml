@@ -2,7 +2,7 @@ name: Version check
 
 on:
   schedule:
-    - cron: '17 */6 * * *'        # every 6 hours (odd minute: top of the hour is the busiest)
+    - cron: '17 */4 * * *'        # every 4 hours: 00:17, 04:17, ... UTC (odd minute: top of the hour is the busiest)
   workflow_dispatch:
     inputs:
       include:
