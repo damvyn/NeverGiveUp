@@ -3,7 +3,7 @@
 Version checker for the software packagers (`New-*Package.ps1`, `Test-*Package.ps1` in the private
 packager repo).
 
-Every 4 hours a GitHub Actions run (Windows runner) executes each packager with the package-library cmdlets mocked:
+Every 3 hours a GitHub Actions run (Windows runner) executes each packager with the package-library cmdlets mocked:
 version detection runs for real, nothing is uploaded, no install script is created. It then checks the
 download link (HEAD / 1-byte GET, nothing is saved).
 
@@ -36,7 +36,7 @@ known packagers are in the results (e.g. a broken checkout).
 | `scripts/Invoke-PackageConnectionTest.ps1` | Runs every packager in a child `powershell.exe` with mocked package-library cmdlets (aliases), a private TEMP folder (removed afterwards), and an `Invoke-WebRequest` / `Save-Module` hook. Writes `results.json`: Product, Version, DownloadUrl, Result, HttpStatus, ... Also works on its own on a test machine. |
 | `scripts/Update-VersionState.ps1` | Compares `results.json` with `state/versions.json`, applies confirmations (closed issues), and opens, updates or closes issues. Writes the run summary. |
 | `state/versions.json` | Per product track: `packaged`, `latest`, link, open issue. Per packager: health. The first run is the baseline: everything found counts as packaged. |
-| `.github/workflows/version-check.yml` | Schedule (`17 */4 * * *`), manual run, and *issue closed* trigger. |
+| `.github/workflows/version-check.yml` | Schedule (`17 */3 * * *`), manual run, and *issue closed* trigger. |
 
 A packager that reports several versions (e.g. Desktop Runtime 8/9/10) gets one track per version line.
 Microsoft 365 packagers are excluded (`-Exclude` default).
