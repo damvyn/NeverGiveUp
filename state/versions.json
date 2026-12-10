@@ -2264,14 +2264,6 @@
       "brokenIssue": null,
       "failCount": 0
     },
-    "New-AdobeReaderX64Package(NoOnlineServices).ps1": {
-      "lastResult": "Fail",
-      "failingSince": "2026-12-10T15:26:41Z",
-      "muted": false,
-      "lastError": "The remote server returned an error: (500) Internal Server Error.",
-      "brokenIssue": 1,
-      "failCount": 2
-    },
     "New-AgisoftViewerPackage.ps1": {
       "lastResult": "OK",
       "muted": false,
@@ -2513,14 +2505,6 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
-    },
-    "New-GhostScriptPackage.ps1": {
-      "lastResult": "Fail",
-      "failingSince": "2026-12-10T15:26:41Z",
-      "muted": false,
-      "lastError": "Silent setup is not supported by the vendor since April 27, 2023",
-      "brokenIssue": 4,
-      "failCount": 2
     },
     "New-GIMPPackage.ps1": {
       "lastResult": "OK",
@@ -2893,8 +2877,8 @@
     "New-TeamsClassicPackage.ps1": {
       "lastResult": "Fail",
       "muted": false,
-      "brokenIssue": null,
-      "failCount": 1,
+      "brokenIssue": 6,
+      "failCount": 2,
       "failingSince": "2026-12-10T15:58:38Z",
       "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
