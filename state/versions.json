@@ -657,6 +657,22 @@
       "script": "New-FlameshotPackage.ps1",
       "issue": null
     },
+    "New-FMEFormPackage.ps1|FME Form (Desktop) 2026": {
+      "vendor": "Safe Software Inc.",
+      "httpStatus": 200,
+      "firstSeen": "2026-12-10T15:58:38Z",
+      "packaged": "2026.3.2",
+      "latest": "2026.3.2",
+      "issue": null,
+      "issueVersion": null,
+      "packagedSince": "2026-12-10T15:58:38Z",
+      "linkResult": "OK",
+      "downloadUrl": "https://downloads.safe.com/fme/2026/win64/fme-form-2026.3.2-b26682-win-x64.exe",
+      "script": "New-FMEFormPackage.ps1",
+      "product": "FME Form (Desktop) 2026",
+      "track": "",
+      "latestSince": "2026-12-10T15:58:38Z"
+    },
     "New-FMEFormPackage.ps1|FME Form(Desktop) 2026": {
       "track": "",
       "latest": "2026.3.2",
@@ -1345,6 +1361,22 @@
       "script": "New-PowerBIPackage.ps1",
       "issue": null
     },
+    "New-PowerBIReportBuilderPackage.ps1|PowerBI Report Builder": {
+      "vendor": "Microsoft",
+      "httpStatus": 200,
+      "firstSeen": "2026-12-10T15:58:38Z",
+      "packaged": "15.7.1821.21",
+      "latest": "15.7.1821.21",
+      "issue": null,
+      "issueVersion": null,
+      "packagedSince": "2026-12-10T15:58:38Z",
+      "linkResult": "OK",
+      "downloadUrl": "https://download.microsoft.com/download/a/2/e/a2ea07b5-5a65-41d7-9ac0-b46ac953ab63/PowerBIReportBuilder.msi",
+      "script": "New-PowerBIReportBuilderPackage.ps1",
+      "product": "PowerBI Report Builder",
+      "track": "",
+      "latestSince": "2026-12-10T15:58:38Z"
+    },
     "New-PowerCLIPackage.ps1|Vmware PowerCLI": {
       "track": "",
       "latest": "13.3.0.24145083",
@@ -1690,9 +1722,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2288,14 +2320,6 @@
       "brokenIssue": null,
       "failCount": 0
     },
-    "New-AzureDataStudioPackage.ps1": {
-      "lastResult": "Fail",
-      "failingSince": "2026-12-10T15:26:41Z",
-      "muted": false,
-      "lastError": "UserOutput:Script execution stopped.",
-      "brokenIssue": 2,
-      "failCount": 2
-    },
     "New-AzureStorageExplorerPackage.ps1": {
       "lastResult": "OK",
       "muted": false,
@@ -2734,6 +2758,12 @@
       "brokenIssue": null,
       "failCount": 0
     },
+    "New-PowerBIReportBuilderPackage.ps1": {
+      "muted": false,
+      "brokenIssue": null,
+      "failCount": 0,
+      "lastResult": "OK"
+    },
     "New-PowerCLIPackage.ps1": {
       "lastResult": "OK",
       "muted": false,
@@ -2861,10 +2891,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-10T15:58:38Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
