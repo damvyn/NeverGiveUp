@@ -434,7 +434,11 @@ function Test-Packager {
             if (-not $source) { $source = @($call.OutFileUris) | Where-Object { $_ -match '^https?://' } | Select-Object -Last 1 }
 
             $problems = @()
-            if ($row.Version -notmatch '^\d+(\.\d+)+$') { $problems += "Unexpected version '$($row.Version)'" }
+            # dotted number, optionally with a vendor prefix ending in '_' and a '-<build>' suffix,
+            # or two such versions joined by ' - ' (Portal format of some packagers), e.g.
+            # 1.2.3 | 2026.07-1 (Anaconda) | py314_26.10.0-0 (Miniconda) | 1.30.320 - 2026.1205.334.0 (Winget)
+            $versionPart = '([A-Za-z]+\d*_)?\d+(\.\d+)+(-\d+)?'
+            if ($row.Version -notmatch "^$versionPart( - $versionPart)?$") { $problems += "Unexpected version '$($row.Version)'" }
 
             $link = if ($source) { Get-LinkVerdict -Url $source -UserAgent $call.UserAgent }
             if ((-not $link -or $link.Verdict -ne 'OK') -and -not $call.Cached) {
