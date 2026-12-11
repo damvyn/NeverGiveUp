@@ -327,6 +327,22 @@
       "script": "New-ChromePackage.ps1",
       "issue": null
     },
+    "New-CiscoWebexPackage.ps1|Webex Meetings": {
+      "script": "New-CiscoWebexPackage.ps1",
+      "latestSince": "2026-12-11T17:12:42Z",
+      "firstSeen": "2026-12-11T17:12:42Z",
+      "issueVersion": null,
+      "downloadUrl": "https://binaries.webex.com/WebexDesktop-Win-64-Gold/20261103185347/Webex.msi",
+      "linkResult": "OK",
+      "product": "Webex Meetings",
+      "track": "",
+      "issue": null,
+      "httpStatus": 200,
+      "packaged": "46.11.0.36194",
+      "vendor": "Cisco",
+      "packagedSince": "2026-12-11T17:12:42Z",
+      "latest": "46.11.0.36194"
+    },
     "New-CitrixWorkspacePackage.ps1|Citrix Workspace App": {
       "track": "",
       "latest": "26.3.20.31",
@@ -1547,19 +1563,19 @@
     },
     "New-RoyalTSPackage.ps1|RoyalTS": {
       "track": "",
-      "latest": "7.04.51113.0",
+      "latest": "26.0.1000.0",
       "vendor": "Code4Ward",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-11T17:12:42Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26.0.1000.0",
       "packaged": "7.04.51113.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.royalapps.com/royalts/royaltsinstaller_7.04.51113.0_x64.msi",
+      "downloadUrl": "https://download.royalapps.com/royalts/royaltsinstaller_26.0.1000.0_x64.msi",
       "httpStatus": 200,
       "product": "RoyalTS",
       "script": "New-RoyalTSPackage.ps1",
-      "issue": null
+      "issue": 15
     },
     "New-RStudioPackage.ps1|RStudio Desktop": {
       "track": "",
@@ -1746,9 +1762,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 206,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2248,6 +2264,22 @@
       "product": "Zoom Client for VDI",
       "script": "New-ZoomVDIPortalPackage.ps1",
       "issue": null
+    },
+    "Test-TesseractOCRPackage.ps1|Tesseract-OCR": {
+      "script": "Test-TesseractOCRPackage.ps1",
+      "latestSince": "2026-12-11T17:12:42Z",
+      "firstSeen": "2026-12-11T17:12:42Z",
+      "issueVersion": null,
+      "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+      "linkResult": "OK",
+      "product": "Tesseract-OCR",
+      "track": "",
+      "issue": null,
+      "httpStatus": 200,
+      "packaged": "5.5.3.20260724",
+      "vendor": "Tesseract-OCR community",
+      "packagedSince": "2026-12-11T17:12:42Z",
+      "latest": "5.5.3.20260724"
     }
   },
   "schema": 1,
@@ -2375,12 +2407,12 @@
       "failCount": 0
     },
     "New-CiscoWebexPackage.ps1": {
-      "lastResult": "Fail",
-      "failingSince": "2026-12-10T15:26:41Z",
+      "lastResult": "OK",
+      "failingSince": null,
       "muted": false,
-      "lastError": "Canot get version from vendors side",
-      "brokenIssue": 3,
-      "failCount": 2
+      "lastError": null,
+      "brokenIssue": null,
+      "failCount": 0
     },
     "New-CitrixWorkspacePackage.ps1": {
       "lastResult": "OK",
@@ -2907,12 +2939,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-11T17:12:42Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
@@ -3085,6 +3117,12 @@
     "New-ZoomVDIPortalPackage.ps1": {
       "lastResult": "OK",
       "muted": false,
+      "brokenIssue": null,
+      "failCount": 0
+    },
+    "Test-TesseractOCRPackage.ps1": {
+      "muted": false,
+      "lastResult": "OK",
       "brokenIssue": null,
       "failCount": 0
     }
