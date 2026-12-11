@@ -265,19 +265,19 @@
     },
     "New-BluebeamRevuPackage.ps1|Revu": {
       "track": "",
-      "latest": "21.12.0",
+      "latest": "21.11.0",
       "vendor": "Bluebeam",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "21.11.0",
       "packaged": "21.12.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://downloads.bluebeam.com/software/downloads/21.12.0/MSIBluebeamRevu21.12.0x64.zip",
+      "downloadUrl": "https://downloads.bluebeam.com/software/downloads/21.11.0/MSIBluebeamRevu21.11.0x64.zip",
       "httpStatus": 200,
       "product": "Revu",
       "script": "New-BluebeamRevuPackage.ps1",
-      "issue": null
+      "issue": 16
     },
     "New-BoxToolsPackage.ps1|Box Tools": {
       "track": "",
@@ -293,7 +293,10 @@
       "httpStatus": 200,
       "product": "Box Tools",
       "script": "New-BoxToolsPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 14568448,
+      "etag": "\"0d4daa2ebeae664d723756465d0cbbf2-2\"",
+      "lastModified": "Thu, 23 Apr 2026 11:56:25 GMT"
     },
     "New-Chrome32bitPackage.ps1|Chrome": {
       "track": "",
@@ -361,15 +364,15 @@
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
       "track": "",
-      "latest": "2.1.345",
+      "latest": "2.1.346",
       "vendor": "Anthropic, PBC",
-      "latestSince": "2026-12-10T22:46:42Z",
+      "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.1.345",
+      "issueVersion": "2.1.346",
       "packaged": "2.1.341",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.345/win32-x64/claude.exe",
+      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.346/win32-x64/claude.exe",
       "httpStatus": 200,
       "product": "Claude Code",
       "script": "New-ClaudeCodePakage.ps1",
@@ -415,19 +418,19 @@
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
       "track": "",
-      "latest": "1.0.124",
+      "latest": "1.0.125",
       "vendor": "GitHub",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "1.0.125",
       "packaged": "1.0.124",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.124/copilot-win32-x64.zip",
+      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.125/copilot-win32-x64.zip",
       "httpStatus": 200,
       "product": "Copilot CLI",
       "script": "New-CopilotCliPackage.ps1",
-      "issue": null
+      "issue": 17
     },
     "New-CSBrowserPackage.ps1|CS Browser": {
       "track": "",
@@ -769,7 +772,10 @@
       "httpStatus": 200,
       "product": "FSLogix Apps Agent",
       "script": "New-FsLogixPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 119201073,
+      "etag": "\"0xEA2E729B5D904003F05BBFC48083B5D06ED1732F13607253AD374A82277EBA8B\"",
+      "lastModified": "Thu, 27 Aug 2026 21:31:45 GMT"
     },
     "New-GIMPPackage.ps1|GIMP": {
       "track": "",
@@ -929,7 +935,10 @@
       "httpStatus": 200,
       "product": "Inkscape",
       "script": "New-InkscapePackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 170323968,
+      "etag": "\"69fa6f99-a26f000\"",
+      "lastModified": "Tue, 05 May 2026 22:30:49 GMT"
     },
     "New-JamTreeSizeFreePackage.ps1|TreeSize Free": {
       "track": "",
@@ -945,7 +954,10 @@
       "httpStatus": 200,
       "product": "TreeSize Free",
       "script": "New-JamTreeSizeFreePackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 16267504,
+      "etag": "\"f838f0-64a8cdb359a6d\"",
+      "lastModified": "Wed, 11 Feb 2026 14:04:53 GMT"
     },
     "New-JamTreeSizePackage.ps1|TreeSize": {
       "track": "",
@@ -961,7 +973,10 @@
       "httpStatus": 200,
       "product": "TreeSize",
       "script": "New-JamTreeSizePackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 38979176,
+      "etag": "\"252c668-65dbd4da83991\"",
+      "lastModified": "Tue, 13 Oct 2026 18:51:33 GMT"
     },
     "New-LibreCadPackage.ps1|LibreCAD": {
       "track": "",
@@ -1047,7 +1062,10 @@
       "httpStatus": 200,
       "product": "MiniConda",
       "script": "New-MinicondaPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 165537176,
+      "etag": "\"58ecae75533dbf832cf1cf1f8348e1af-20\"",
+      "lastModified": "Wed, 09 Dec 2026 17:35:51 GMT"
     },
     "New-MountainduckPackage.ps1|Mountain Duck": {
       "track": "",
@@ -1096,6 +1114,25 @@
       "product": "NanaZip",
       "script": "New-NanaZipPackage.ps1",
       "issue": null
+    },
+    "New-NawisworkFreedomPackage.ps1|Navisworks Freedom": {
+      "track": "",
+      "linkResult": "OK",
+      "contentLength": 1351894552,
+      "packaged": "2027.24.0.145324",
+      "firstSeen": "2026-12-11T22:24:41Z",
+      "issueVersion": null,
+      "script": "New-NawisworkFreedomPackage.ps1",
+      "downloadUrl": "https://dds.autodesk.com/NetSWDLD/ODIS/prd/2027/NAVFREE/52AC45A2-3099-370C-8394-8B347967768B/SFX/Autodesk_Navisworks_Freedom_2027_Win_64bit_db.sfx.exe",
+      "lastModified": "Mon, 09 Mar 2026 08:58:26 GMT",
+      "httpStatus": 200,
+      "etag": "\"e09b4a9448e61aaf3733c33f7a099fda:1773046706.785379\"",
+      "latest": "2027.24.0.145324",
+      "product": "Navisworks Freedom",
+      "issue": null,
+      "vendor": "Autodesk",
+      "packagedSince": "2026-12-11T22:24:41Z",
+      "latestSince": "2026-12-11T22:24:41Z"
     },
     "New-NmapPortalPackage.ps1|Nmap": {
       "track": "",
@@ -1159,7 +1196,10 @@
       "httpStatus": 200,
       "product": "OfficeConnect",
       "script": "New-OfficeConnectPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 22204464,
+      "etag": "\"6aa441d2-152d030\"",
+      "lastModified": "Fri, 11 Sep 2026 18:00:50 GMT"
     },
     "New-OmnissaHorizonClient.ps1|Horizon Client": {
       "track": "",
@@ -1179,19 +1219,19 @@
     },
     "New-OneDrivePackage.ps1|OneDrive": {
       "track": "",
-      "latest": "26.213.1101.0009",
+      "latest": "26.218.1108.0006",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26.218.1108.0006",
       "packaged": "26.213.1101.0009",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://oneclient.sfx.ms/Win/Installers/26.213.1101.0009/amd64/OneDriveSetup.exe",
+      "downloadUrl": "https://oneclient.sfx.ms/Win/Installers/26.218.1108.0006/amd64/OneDriveSetup.exe",
       "httpStatus": 200,
       "product": "OneDrive",
       "script": "New-OneDrivePackage.ps1",
-      "issue": null
+      "issue": 18
     },
     "New-OracleJRE8Package.ps1|Java": {
       "track": "",
@@ -1303,7 +1343,10 @@
       "httpStatus": 200,
       "product": "PC-PUMP",
       "script": "New-PcPumpPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 301960224,
+      "etag": "0x8DEDC5794266D1D",
+      "lastModified": "Tue, 07 Jul 2026 18:43:03 GMT"
     },
     "New-PDFsamBasicPackage.ps1|PDFsamBasic": {
       "track": "",
@@ -1351,7 +1394,10 @@
       "httpStatus": 200,
       "product": "Planning for Excel",
       "script": "New-PlanningExcelPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 6285232,
+      "etag": "\"6aa441d2-5fe7b0\"",
+      "lastModified": "Fri, 11 Sep 2026 18:00:50 GMT"
     },
     "New-PLSQLDeveloperPackage.ps1|PL/SQL Developer": {
       "track": "",
@@ -1383,7 +1429,10 @@
       "httpStatus": 200,
       "product": "Power Automate Desktop",
       "script": "New-PowerAutomateDesktopPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 501117008,
+      "etag": "\"0x543F2B1ED70E017F76A8F8C17A5D59DE820D0C1C8C55869B879B8F0479CBE8A6\"",
+      "lastModified": "Wed, 25 Nov 2026 11:12:56 GMT"
     },
     "New-PowerBIPackage.ps1|PowerBI Desktop": {
       "track": "",
@@ -1399,7 +1448,10 @@
       "httpStatus": 200,
       "product": "PowerBI Desktop",
       "script": "New-PowerBIPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 720272112,
+      "etag": "\"0x800BC95B770763F2A8F9163636481699B60629E0604FED7160C57C1251C1D963\"",
+      "lastModified": "Tue, 08 Dec 2026 18:35:28 GMT"
     },
     "New-PowerBIReportBuilderPackage.ps1|PowerBI Report Builder": {
       "vendor": "Microsoft",
@@ -1415,7 +1467,10 @@
       "script": "New-PowerBIReportBuilderPackage.ps1",
       "product": "PowerBI Report Builder",
       "track": "",
-      "latestSince": "2026-12-10T15:58:38Z"
+      "latestSince": "2026-12-10T15:58:38Z",
+      "contentLength": 98541568,
+      "etag": "\"0xF2793F1B39A2C36C543B7334BC450912CF8353EE24178DB0BEE4894C1D461384\"",
+      "lastModified": "Thu, 15 Oct 2026 19:11:28 GMT"
     },
     "New-PowerCLIPackage.ps1|Vmware PowerCLI": {
       "track": "",
@@ -1762,9 +1817,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -1815,7 +1870,10 @@
       "httpStatus": 200,
       "product": "TeamViewer",
       "script": "New-TeamViewerPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 77977512,
+      "etag": "\"0x8DF56BD55A160A4\"",
+      "lastModified": "Thu, 10 Dec 2026 12:58:49 GMT"
     },
     "New-TeraCopyPackage.ps1|TeraCopy": {
       "track": "",
@@ -1831,7 +1889,10 @@
       "httpStatus": 200,
       "product": "TeraCopy",
       "script": "New-TeraCopyPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 15405824,
+      "etag": "\"aece40e7065495432ef344c98f8df5d6\"",
+      "lastModified": "Sat, 10 Oct 2026 14:11:05 GMT"
     },
     "New-ThunderbirdESRPackage.ps1|Thunderbird ESR": {
       "track": "",
@@ -1943,7 +2004,10 @@
       "httpStatus": 200,
       "product": "UltraCompare",
       "script": "New-UltraComparePackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 175202304,
+      "etag": "\"c88dc21975a65bd11fece566dbaf078b\"",
+      "lastModified": "Thu, 29 Jan 2026 15:18:21 GMT"
     },
     "New-UltraEditPackage.ps1|UltraEdit": {
       "track": "",
@@ -1959,7 +2023,10 @@
       "httpStatus": 200,
       "product": "UltraEdit",
       "script": "New-UltraEditPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 489717760,
+      "etag": "\"4f912a978ce147866b6004a777aba4be\"",
+      "lastModified": "Thu, 29 Oct 2026 12:41:36 GMT"
     },
     "New-VcRedist2015+Package.ps1|Visual C++ Redistributable|14.44.35211.0": {
       "track": "14.44.35211.0",
@@ -1971,11 +2038,14 @@
       "packaged": "14.44.35211.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
       "script": "New-VcRedist2015+Package.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 13953392,
+      "etag": "\"0x10BF8B899F7ECDE13007C6B8EADE25FE81C84332D9C122149462D213DF0E37C7\"",
+      "lastModified": "Tue, 01 Dec 2026 05:07:37 GMT"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
@@ -2199,7 +2269,10 @@
       "httpStatus": 200,
       "product": "Windows Package Manager (Winget)",
       "script": "New-WingetPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 219133260,
+      "etag": "\"0x8DF54C2BF659BC2\"",
+      "lastModified": "Tue, 08 Dec 2026 00:32:32 GMT"
     },
     "New-WinMergePackage.ps1|WinMerge": {
       "track": "",
@@ -2263,7 +2336,10 @@
       "httpStatus": 200,
       "product": "Zoom Client for VDI",
       "script": "New-ZoomVDIPortalPackage.ps1",
-      "issue": null
+      "issue": null,
+      "contentLength": 206764032,
+      "etag": "\"1c941a4235aec86c4f406f2849609e87-25\"",
+      "lastModified": "Mon, 30 Nov 2026 04:11:45 GMT"
     },
     "Test-TesseractOCRPackage.ps1|Tesseract-OCR": {
       "script": "Test-TesseractOCRPackage.ps1",
@@ -2691,12 +2767,12 @@
       "failCount": 0
     },
     "New-NawisworkFreedomPackage.ps1": {
-      "lastResult": "Fail",
-      "failingSince": "2026-12-10T15:26:41Z",
+      "lastResult": "OK",
+      "failingSince": null,
       "muted": false,
-      "lastError": "Cannot process argument transformation on parameter 'Uri'. Cannot convert value \"https:///dist/files/7za.zip\" to type \"System.Uri\". Error: \"Invalid URI: The hostname could not be parsed.\"",
-      "brokenIssue": 5,
-      "failCount": 2
+      "lastError": null,
+      "brokenIssue": null,
+      "failCount": 0
     },
     "New-NmapPortalPackage.ps1": {
       "lastResult": "OK",
@@ -2939,12 +3015,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T17:12:42Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
