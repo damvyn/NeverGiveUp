@@ -1746,9 +1746,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2907,12 +2907,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T08:21:51Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
