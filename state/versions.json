@@ -1748,7 +1748,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -1979,19 +1979,19 @@
     },
     "New-VimPackage.ps1|Vim": {
       "track": "",
-      "latest": "9.2.1499",
+      "latest": "9.2.1514",
       "vendor": "Vim",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-11T13:20:17Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "9.2.1514",
       "packaged": "9.2.1499",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1499/gvim_9.2.1499_x64.exe",
+      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1514/gvim_9.2.1514_x64.exe",
       "httpStatus": 200,
       "product": "Vim",
       "script": "New-VimPackage.ps1",
-      "issue": null
+      "issue": 14
     },
     "New-VlcPackage.ps1|VLC Media Player": {
       "track": "",
@@ -2289,12 +2289,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T10:46:37Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "Warn",
@@ -2443,12 +2443,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T10:46:37Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2621,12 +2621,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T10:46:37Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
