@@ -179,9 +179,13 @@ foreach ($key in @($state.products.Keys)) {
     if (-not $p.issue) { continue }
     $issue = Get-Issue $p.issue
     if ($issue -and $issue.state -eq 'closed') {
+        # When you closed it, not when this run noticed (up to a schedule interval later)
+        $closedAt = if ($issue.closed_at -is [datetime]) { $issue.closed_at.ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ') }
+                    elseif ($issue.closed_at) { ([datetimeoffset]$issue.closed_at).UtcDateTime.ToString('yyyy-MM-ddTHH:mm:ssZ') }
+                    else { $now }
         $p.packaged = $p.issueVersion
-        $p.packagedSince = $now
-        $p.lastConfirmation = @{ version = $p.issueVersion; issue = $p.issue; reason = $issue.state_reason; at = $now }
+        $p.packagedSince = $closedAt
+        $p.lastConfirmation = @{ version = $p.issueVersion; issue = $p.issue; reason = $issue.state_reason; at = $closedAt }
         Write-Host "Confirmed: $key packaged = $($p.issueVersion) (issue #$($p.issue) $($issue.state_reason))"
         $p.issue = $null; $p.issueVersion = $null
     }

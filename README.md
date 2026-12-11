@@ -18,7 +18,7 @@ GitHub emails you about new issues when you watch the repo (**Watch → All acti
 
 1. You get a `new-version` issue.
 2. Run the packager in the build system as usual.
-3. **Close the issue.** The run triggered by closing it records that version as packaged.
+3. **Close the issue.** The next run records that version as packaged, dated when you closed it.
    Close it as **not planned** to skip a version: it is recorded the same way and you won't be
    asked about it again.
 
@@ -36,7 +36,7 @@ known packagers are in the results (e.g. a broken checkout).
 | `scripts/Invoke-PackageConnectionTest.ps1` | Runs every packager in a child `powershell.exe` with mocked package-library cmdlets (aliases), a private TEMP folder (removed afterwards), and an `Invoke-WebRequest` / `Save-Module` hook. Writes `results.json`: Product, Version, DownloadUrl, Result, HttpStatus, ... Also works on its own on a test machine. |
 | `scripts/Update-VersionState.ps1` | Compares `results.json` with `state/versions.json`, applies confirmations (closed issues), and opens, updates or closes issues. Writes the run summary. |
 | `state/versions.json` | Per product track: `packaged`, `latest`, link, open issue. Per packager: health. The first run is the baseline: everything found counts as packaged. |
-| `.github/workflows/version-check.yml` | Schedule (`17 */3 * * *`), manual run, and *issue closed* trigger. |
+| `.github/workflows/version-check.yml` | Schedule (UTC; in UTC+2: Mon–Fri every 3 h from 06:00 to 18:00, otherwise every 6 h) and manual run. |
 
 A packager that reports several versions (e.g. Desktop Runtime 8/9/10) gets one track per version line.
 Microsoft 365 packagers are excluded (`-Exclude` default).

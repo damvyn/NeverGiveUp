@@ -11,8 +11,7 @@ on:
         description: 'Packagers to test (comma-separated patterns, empty = all)'
         required: false
         default: ''
-  issues:
-    types: [closed]               # closing a new-version issue = "packaged": state is updated right away
+  # No trigger on closing an issue: every run records the issues closed since the last run.
 
 permissions:
   contents: write                 # commit state/versions.json
@@ -26,10 +25,6 @@ concurrency:
 
 jobs:
   check:
-    if: >-
-      github.event_name != 'issues' ||
-      contains(github.event.issue.labels.*.name, 'new-version') ||
-      contains(github.event.issue.labels.*.name, 'broken')
     runs-on: windows-latest
     timeout-minutes: 120
     steps:
