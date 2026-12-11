@@ -183,15 +183,21 @@
       "vendor": "Lexicos",
       "latestSince": "2026-12-11T07:44:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.0.34",
-      "packaged": "2.0.33",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2.0.34",
+      "packagedSince": "2026-12-11T07:55:46Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe",
       "httpStatus": 200,
       "product": "Autohotkey",
       "script": "New-AutoHotkeyPackage.ps1",
-      "issue": 12
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 12,
+        "reason": "completed",
+        "version": "2.0.34",
+        "at": "2026-12-11T07:55:46Z"
+      }
     },
     "New-AwsCliPackage.ps1|AWS CLI": {
       "track": "",
@@ -375,15 +381,21 @@
       "vendor": "OpenAI",
       "latestSince": "2026-12-11T07:44:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "0.177.1",
-      "packaged": "0.175.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "0.177.1",
+      "packagedSince": "2026-12-11T07:55:46Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-package-x86_64-pc-windows-msvc.tar.gz",
       "httpStatus": 200,
       "product": "Codex",
       "script": "New-CodexPackage.ps1",
-      "issue": 10
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 10,
+        "reason": "completed",
+        "version": "0.177.1",
+        "at": "2026-12-11T07:55:46Z"
+      }
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
       "track": "",
@@ -2265,10 +2277,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-11T07:55:46Z",
+      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "Warn",
@@ -2417,10 +2431,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-11T07:55:46Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2593,10 +2609,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-11T07:55:46Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
