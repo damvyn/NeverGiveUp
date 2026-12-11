@@ -36,6 +36,7 @@
     AUTHOR:             damvyn
     HISTORY:
         [2026-12-10]    v.1.0   init
+        [2026-12-11]    v.1.1   store contentLength / etag / lastModified for downloads made before the library check
 #>
 
 [CmdletBinding()]
@@ -228,6 +229,11 @@ foreach ($group in ($rows | Group-Object Script)) {
         $p.script = $row.Script; $p.product = $row.Product; $p.vendor = $row.Vendor; $p.track = $track
         $p.latest = $row.Version; $p.downloadUrl = $row.DownloadUrl; $p.linkResult = $row.Result
         $p.httpStatus = $row.HttpStatus
+        # file headers of downloads made before the library check: next run skips the download when unchanged
+        if (($row.Fetched -or $row.Cached) -and $row.ContentLength -and ($row.ETag -or $row.LastModified)) {
+            $p.contentLength = $row.ContentLength; $p.etag = $row.ETag; $p.lastModified = $row.LastModified
+        }
+        else { foreach ($k in 'contentLength', 'etag', 'lastModified') { $p.Remove($k) } }
 
         if ($p.latest -ne $p.packaged) {
             $newVersions.Add($p)

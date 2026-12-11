@@ -2,9 +2,10 @@ name: Version check
 
 on:
   schedule:
-    # Times are UTC. In UTC+2: Mon-Fri every 3 h from 06:00 to 18:00, all other time every 6 h.
-    - cron: '0 4,10,16,22 * * *'  # every day: 00:00, 06:00, 12:00, 18:00 (UTC+2)
-    - cron: '0 7,13 * * 1-5'      # Mon-Fri also: 09:00, 15:00 (UTC+2)
+    # Times are UTC. Mon-Fri every 3 h 06:23-18:23 in UTC+2 (07:23-19:23 in summer time); no weekend runs.
+    # Minute 23, not 0: GitHub delays or drops scheduled runs at the top of the hour (high load).
+    # Monday 06:23 picks up everything released over the weekend.
+    - cron: '23 4,7,10,13,16 * * 1-5'
   workflow_dispatch:
     inputs:
       include:
@@ -58,7 +59,9 @@ jobs:
           GH_API_TOKEN: ${{ github.token }}   # added to the packagers' api.github.com calls
           INCLUDE: ${{ github.event.inputs.include }}
         run: |
-          $params = @{ Path = 'packagers'; OutputPath = 'results.json'; TimeoutSec = 600 }
+          # StatePath (read only): skip big downloads whose link and file did not change since the last run
+          # ThrottleLimit: packagers tested at the same time (windows-latest: 4 vCPU)
+          $params = @{ Path = 'packagers'; OutputPath = 'results.json'; StatePath = 'state/versions.json'; ThrottleLimit = 4; TimeoutSec = 600 }
           if ($env:INCLUDE) { $params.Include = $env:INCLUDE -split '\s*,\s*' }
           & .\scripts\Invoke-PackageConnectionTest.ps1 @params
           if (-not (Test-Path results.json)) { throw 'No results produced' }

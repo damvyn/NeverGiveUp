@@ -3,7 +3,7 @@
 Version checker for the software packagers (`New-*Package.ps1`, `Test-*Package.ps1` in the private
 packager repo).
 
-Every 3 hours a GitHub Actions run (Windows runner) executes each packager with the package-library cmdlets mocked:
+Every 3 hours on weekdays a GitHub Actions run (Windows runner) executes each packager with the package-library cmdlets mocked:
 version detection runs for real, nothing is uploaded, no install script is created. It then checks the
 download link (HEAD / 1-byte GET, nothing is saved).
 
@@ -33,12 +33,19 @@ known packagers are in the results (e.g. a broken checkout).
 
 | File | Purpose |
 |---|---|
-| `scripts/Invoke-PackageConnectionTest.ps1` | Runs every packager in a child `powershell.exe` with mocked package-library cmdlets (aliases), a private TEMP folder (removed afterwards), and an `Invoke-WebRequest` / `Save-Module` hook. Writes `results.json`: Product, Version, DownloadUrl, Result, HttpStatus, ... Also works on its own on a test machine. |
+| `scripts/Invoke-PackageConnectionTest.ps1` | Runs every packager in a child `powershell.exe` with mocked package-library cmdlets (aliases), a private TEMP folder (removed afterwards), and an `Invoke-WebRequest` / `Save-Module` hook. `-ThrottleLimit` packagers run at the same time (default 4). Writes `results.json` (sorted by script): Product, Version, DownloadUrl, Result, HttpStatus, ... Also works on its own on a test machine. |
 | `scripts/Update-VersionState.ps1` | Compares `results.json` with `state/versions.json`, applies confirmations (closed issues), and opens, updates or closes issues. Writes the run summary. |
-| `state/versions.json` | Per product track: `packaged`, `latest`, link, open issue. Per packager: health. The first run is the baseline: everything found counts as packaged. |
-| `.github/workflows/version-check.yml` | Schedule (UTC; in UTC+2: Mon–Fri every 3 h from 06:00 to 18:00, otherwise every 6 h) and manual run. |
+| `state/versions.json` | Per product track: `packaged`, `latest`, link (plus file headers for big downloads, see above), open issue. Per packager: health. The first run is the baseline: everything found counts as packaged. |
+| `.github/workflows/version-check.yml` | Schedule (UTC; in UTC+2: Mon–Fri every 3 h from 06:23 to 18:23, no weekend runs) and manual run. |
 
 A packager that reports several versions (e.g. Desktop Runtime 8/9/10) gets one track per version line.
+
+**Big downloads before the version is known** (e.g. Navisworks Freedom: 1.35 GB, version only in
+`setup.xml` inside the media): the first run downloads as usual and stores the link with its
+`Content-Length`, `ETag` and `Last-Modified` in `state/versions.json`. Later runs compare the link the
+packager is about to download with the stored one; when the link is the same and a HEAD request still
+reports the same headers, the download is skipped and the stored version is reported again
+(`Cached = true` in `results.json`). A new link or any changed header means a normal download.
 Microsoft 365 packagers are excluded (`-Exclude` default).
 
 ## Setup
@@ -76,6 +83,9 @@ $env:GH_API_TOKEN = '<token>'
 # version + link report only (JSON), no state, no issues
 .\scripts\Invoke-PackageConnectionTest.ps1 -Path C:\Packagers -OutputPath .\results.json
 
+# same, skipping big downloads that did not change since the state was written
+.\scripts\Invoke-PackageConnectionTest.ps1 -Path C:\Packagers -OutputPath .\results.json -StatePath .\state\versions.json
+
 # preview what the checker would do with the issues
 pwsh .\scripts\Update-VersionState.ps1 -ResultsPath .\results.json -StatePath $env:TEMP\versions.json -DryRun
 ```
@@ -89,6 +99,7 @@ It changes no state and no issues.
   product names, versions, links and packager error messages, never the packager source code.
 - Public repos: unlimited Actions minutes. GitHub disables scheduled workflows after 60 days without
   activity, so the workflow makes a keep-alive commit when nothing changed for 45 days.
-- Scheduled runs can start late or, rarely, be skipped when GitHub is busy.
+- Scheduled runs can start late or be skipped when GitHub is busy (worst at the top of the hour, hence
+  minute 23). For guaranteed runs, start the workflow from outside with a `workflow_dispatch` API call.
 - Some vendors block cloud IP ranges. Such packagers show up as `broken` here even though they work
   in the build system.
