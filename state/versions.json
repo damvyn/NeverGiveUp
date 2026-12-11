@@ -563,15 +563,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-11T07:44:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.55",
-      "packaged": "158.0.4370.61",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.55",
+      "packagedSince": "2026-12-11T08:21:51Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/43207df9-e138-4c66-b6d4-73b5f82d6702/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
       "httpStatus": 200,
       "product": "Edge WebView2 Runtime",
       "script": "New-EdgeWebView2RuntimePackage.ps1",
-      "issue": 13
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 13,
+        "version": "159.0.4402.55",
+        "at": "2026-12-11T08:21:51Z",
+        "reason": "completed"
+      }
     },
     "New-EndNotePackage.ps1|EndNote": {
       "track": "",
@@ -995,15 +1001,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-11T07:44:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.55",
-      "packaged": "158.0.4370.61",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.55",
+      "packagedSince": "2026-12-11T08:21:51Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/9f23c1fb-a743-4cb6-b882-100a949c53ab/MicrosoftEdgeEnterpriseX64.msi",
       "httpStatus": 200,
       "product": "Edge (Chromium)",
       "script": "New-MicrosoftEdgePackage.ps1",
-      "issue": 11
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 11,
+        "version": "159.0.4402.55",
+        "at": "2026-12-11T08:21:51Z",
+        "reason": "completed"
+      }
     },
     "New-MinicondaPackage.ps1|MiniConda": {
       "track": "",
@@ -1734,9 +1746,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2277,12 +2289,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T07:55:46Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "Warn",
@@ -2431,12 +2443,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T07:55:46Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2609,12 +2621,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-11T07:55:46Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -2895,12 +2907,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-11T08:21:51Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
