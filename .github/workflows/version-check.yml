@@ -35,6 +35,10 @@ jobs:
     steps:
       - name: Checkout NeverGiveUp
         uses: actions/checkout@v4
+        with:
+          # The branch as it is now, not the commit the run was queued with: a run that waited
+          # behind another one must start from the state that run committed.
+          ref: ${{ github.ref }}    # given explicitly, checkout fetches the branch tip instead of github.sha
 
       - name: Check configuration
         shell: pwsh
@@ -89,6 +93,12 @@ jobs:
             if ((Get-Date) - $last -gt [timespan]::FromDays(45)) { git commit --allow-empty -m 'Keep-alive' }
           }
           git push
+          if ($LASTEXITCODE -ne 0) {
+            # Someone pushed meanwhile (e.g. a workflow edit): put the state commit on top and retry.
+            # A conflict in state/versions.json stops here; the next run recomputes the state.
+            git pull --rebase
+            if ($LASTEXITCODE -eq 0) { git push }
+          }
           exit $LASTEXITCODE
 
       - name: Upload results
