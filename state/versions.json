@@ -122,7 +122,7 @@
       "issueVersion": null,
       "packaged": "2026.07-1",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Warn",
+      "linkResult": "OK",
       "downloadUrl": "https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Windows-x86_64.exe",
       "httpStatus": 200,
       "product": "Anaconda3",
@@ -163,19 +163,19 @@
     },
     "New-AstralUVPackage.ps1|uv": {
       "track": "",
-      "latest": "0.13.14",
+      "latest": "0.13.15",
       "vendor": "Astral",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-12T23:41:04Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "0.13.15",
       "packaged": "0.13.14",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-pc-windows-msvc.zip",
+      "downloadUrl": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
       "httpStatus": 200,
       "product": "uv",
       "script": "New-AstralUVPackage.ps1",
-      "issue": null
+      "issue": 19
     },
     "New-AutoHotkeyPackage.ps1|Autohotkey": {
       "track": "",
@@ -396,19 +396,19 @@
     },
     "New-CodexPackage.ps1|Codex": {
       "track": "",
-      "latest": "0.177.1",
+      "latest": "0.177.4",
       "vendor": "OpenAI",
-      "latestSince": "2026-12-11T07:44:36Z",
+      "latestSince": "2026-12-12T23:41:04Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "0.177.4",
       "packaged": "0.177.1",
       "packagedSince": "2026-12-11T07:55:46Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-package-x86_64-pc-windows-msvc.tar.gz",
+      "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-package-x86_64-pc-windows-msvc.tar.gz",
       "httpStatus": 200,
       "product": "Codex",
       "script": "New-CodexPackage.ps1",
-      "issue": null,
+      "issue": 20,
       "lastConfirmation": {
         "issue": 10,
         "reason": "completed",
@@ -1057,7 +1057,7 @@
       "issueVersion": null,
       "packaged": "py314_26.10.0-0",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Warn",
+      "linkResult": "OK",
       "downloadUrl": "https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe",
       "httpStatus": 200,
       "product": "MiniConda",
@@ -2028,6 +2028,25 @@
       "etag": "\"4f912a978ce147866b6004a777aba4be\"",
       "lastModified": "Thu, 29 Oct 2026 12:41:36 GMT"
     },
+    "New-VcRedist2015+Package.ps1|Visual C++ Redistributable": {
+      "httpStatus": 200,
+      "issue": null,
+      "vendor": "Microsoft",
+      "packagedSince": "2026-12-12T23:41:04Z",
+      "contentLength": 13953392,
+      "firstSeen": "2026-12-12T23:41:04Z",
+      "track": "",
+      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
+      "latestSince": "2026-12-12T23:41:04Z",
+      "etag": "\"0x10BF8B899F7ECDE13007C6B8EADE25FE81C84332D9C122149462D213DF0E37C7\"",
+      "linkResult": "OK",
+      "lastModified": "Tue, 01 Dec 2026 05:07:37 GMT",
+      "latest": "14.44.35211.0",
+      "script": "New-VcRedist2015+Package.ps1",
+      "product": "Visual C++ Redistributable",
+      "packaged": "14.44.35211.0",
+      "issueVersion": null
+    },
     "New-VcRedist2015+Package.ps1|Visual C++ Redistributable|14.44.35211.0": {
       "track": "14.44.35211.0",
       "latest": "14.44.35211.0",
@@ -2264,7 +2283,7 @@
       "issueVersion": null,
       "packaged": "1.30.320 - 2026.1205.334.0",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Warn",
+      "linkResult": "OK",
       "downloadUrl": "https://github.com/microsoft/winget-cli/releases/download/v1.30.320/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle",
       "httpStatus": 200,
       "product": "Windows Package Manager (Winget)",
@@ -2405,7 +2424,7 @@
       "lastError": null
     },
     "New-AnacondaPackage.ps1": {
-      "lastResult": "Warn",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
@@ -2743,7 +2762,7 @@
       "failCount": 0
     },
     "New-MinicondaPackage.ps1": {
-      "lastResult": "Warn",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
@@ -3167,7 +3186,7 @@
       "failCount": 0
     },
     "New-WingetPackage.ps1": {
-      "lastResult": "Warn",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
