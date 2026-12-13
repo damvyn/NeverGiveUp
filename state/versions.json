@@ -2057,14 +2057,14 @@
       "packaged": "14.44.35211.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
       "script": "New-VcRedist2015+Package.ps1",
       "issue": null,
-      "contentLength": 25635768,
-      "etag": "\"0x7BCF1391B60C10E3084FA59A72E7FE22590B37EB06FA8F77F6AABB287096E88F\"",
-      "lastModified": "Tue, 01 Dec 2026 05:08:27 GMT"
+      "contentLength": 13953392,
+      "etag": "\"0x10BF8B899F7ECDE13007C6B8EADE25FE81C84332D9C122149462D213DF0E37C7\"",
+      "lastModified": "Tue, 01 Dec 2026 05:07:37 GMT"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
