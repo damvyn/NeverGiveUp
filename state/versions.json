@@ -402,15 +402,21 @@
       "vendor": "Anthropic, PBC",
       "latestSince": "2026-12-11T07:44:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "19.9903.1",
-      "packaged": "18.57950.2",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "19.9903.1",
+      "packagedSince": "2026-12-14T14:14:38Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix",
       "httpStatus": 200,
       "product": "Claude Desktop",
       "script": "New-ClaudeDesktopPackage.ps1",
-      "issue": 9
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-14T14:14:38Z",
+        "version": "19.9903.1",
+        "issue": 9
+      }
     },
     "New-CodexPackage.ps1|Codex": {
       "track": "",
@@ -462,15 +468,21 @@
       "vendor": "Netsdk Software FZE",
       "latestSince": "2026-12-14T14:04:50Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "13.7.9",
-      "packaged": "13.6.9",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "13.7.9",
+      "packagedSince": "2026-12-14T14:35:05Z",
       "linkResult": "OK",
       "downloadUrl": "https://s3browser.com/download/s3browser-13-7-9.msi",
       "httpStatus": 200,
       "product": "CS Browser",
       "script": "New-CSBrowserPackage.ps1",
-      "issue": 21
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-14T14:35:05Z",
+        "version": "13.7.9",
+        "issue": 21
+      }
     },
     "New-CutePDFWriterPackage.ps1|CutePDF Writer": {
       "track": "",
@@ -1853,9 +1865,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2760,12 +2772,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-14T14:12:35Z",
-      "lastError": "The remote server returned an error: (503) Server Unavailable."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -2792,12 +2804,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-14T14:12:35Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3078,12 +3090,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T14:36:19Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
