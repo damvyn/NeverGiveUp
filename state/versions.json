@@ -167,15 +167,21 @@
       "vendor": "Astral",
       "latestSince": "2026-12-12T23:41:04Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "0.13.15",
-      "packaged": "0.13.14",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "0.13.15",
+      "packagedSince": "2026-12-14T07:31:31Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
       "httpStatus": 200,
       "product": "uv",
       "script": "New-AstralUVPackage.ps1",
-      "issue": 19
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T07:31:31Z",
+        "version": "0.13.15",
+        "issue": 19,
+        "reason": "completed"
+      }
     },
     "New-AutoHotkeyPackage.ps1|Autohotkey": {
       "track": "",
@@ -269,15 +275,21 @@
       "vendor": "Bluebeam",
       "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "21.11.0",
-      "packaged": "21.12.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "21.11.0",
+      "packagedSince": "2026-12-14T07:33:09Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.bluebeam.com/software/downloads/21.11.0/MSIBluebeamRevu21.11.0x64.zip",
       "httpStatus": 200,
       "product": "Revu",
       "script": "New-BluebeamRevuPackage.ps1",
-      "issue": 16
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T07:33:09Z",
+        "version": "21.11.0",
+        "issue": 16,
+        "reason": "completed"
+      }
     },
     "New-BoxToolsPackage.ps1|Box Tools": {
       "track": "",
@@ -400,20 +412,20 @@
       "vendor": "OpenAI",
       "latestSince": "2026-12-12T23:41:04Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "0.177.4",
-      "packaged": "0.177.1",
-      "packagedSince": "2026-12-11T07:55:46Z",
+      "issueVersion": null,
+      "packaged": "0.177.4",
+      "packagedSince": "2026-12-14T07:31:31Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-package-x86_64-pc-windows-msvc.tar.gz",
       "httpStatus": 200,
       "product": "Codex",
       "script": "New-CodexPackage.ps1",
-      "issue": 20,
+      "issue": null,
       "lastConfirmation": {
-        "issue": 10,
-        "reason": "completed",
-        "version": "0.177.1",
-        "at": "2026-12-11T07:55:46Z"
+        "at": "2026-12-14T07:31:31Z",
+        "version": "0.177.4",
+        "issue": 20,
+        "reason": "completed"
       }
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
@@ -422,15 +434,21 @@
       "vendor": "GitHub",
       "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.0.125",
-      "packaged": "1.0.124",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "1.0.125",
+      "packagedSince": "2026-12-14T07:33:40Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.125/copilot-win32-x64.zip",
       "httpStatus": 200,
       "product": "Copilot CLI",
       "script": "New-CopilotCliPackage.ps1",
-      "issue": 17
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T07:33:40Z",
+        "version": "1.0.125",
+        "issue": 17,
+        "reason": "completed"
+      }
     },
     "New-CSBrowserPackage.ps1|CS Browser": {
       "track": "",
@@ -1223,15 +1241,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26.218.1108.0006",
-      "packaged": "26.213.1101.0009",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26.218.1108.0006",
+      "packagedSince": "2026-12-14T07:31:30Z",
       "linkResult": "OK",
       "downloadUrl": "https://oneclient.sfx.ms/Win/Installers/26.218.1108.0006/amd64/OneDriveSetup.exe",
       "httpStatus": 200,
       "product": "OneDrive",
       "script": "New-OneDrivePackage.ps1",
-      "issue": 18
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T07:31:30Z",
+        "version": "26.218.1108.0006",
+        "issue": 18,
+        "reason": "completed"
+      }
     },
     "New-OracleJRE8Package.ps1|Java": {
       "track": "",
@@ -1622,15 +1646,21 @@
       "vendor": "Code4Ward",
       "latestSince": "2026-12-11T17:12:42Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26.0.1000.0",
-      "packaged": "7.04.51113.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26.0.1000.0",
+      "packagedSince": "2026-12-14T07:37:17Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.royalapps.com/royalts/royaltsinstaller_26.0.1000.0_x64.msi",
       "httpStatus": 200,
       "product": "RoyalTS",
       "script": "New-RoyalTSPackage.ps1",
-      "issue": 15
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T07:37:17Z",
+        "version": "26.0.1000.0",
+        "issue": 15,
+        "reason": "completed"
+      }
     },
     "New-RStudioPackage.ps1|RStudio Desktop": {
       "track": "",
@@ -1817,9 +1847,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3034,12 +3064,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T07:38:06Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
