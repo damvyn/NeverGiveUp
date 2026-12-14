@@ -207,15 +207,15 @@
     },
     "New-AwsCliPackage.ps1|AWS CLI": {
       "track": "",
-      "latest": "2.43.7",
+      "latest": "2.44.0",
       "vendor": "Amazon",
-      "latestSince": "2026-12-10T22:46:42Z",
+      "latestSince": "2026-12-14T22:18:30Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.43.7",
+      "issueVersion": "2.44.0",
       "packaged": "2.43.6",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.43.7.msi",
+      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.0.msi",
       "httpStatus": 200,
       "product": "AWS CLI",
       "script": "New-AwsCliPackage.ps1",
@@ -376,19 +376,19 @@
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
       "track": "",
-      "latest": "2.1.346",
+      "latest": "2.1.347",
       "vendor": "Anthropic, PBC",
-      "latestSince": "2026-12-11T22:24:41Z",
+      "latestSince": "2026-12-14T22:18:30Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.1.347",
       "packaged": "2.1.346",
       "packagedSince": "2026-12-14T10:53:49Z",
       "linkResult": "OK",
-      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.346/win32-x64/claude.exe",
+      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.347/win32-x64/claude.exe",
       "httpStatus": 200,
       "product": "Claude Code",
       "script": "New-ClaudeCodePakage.ps1",
-      "issue": null,
+      "issue": 24,
       "lastConfirmation": {
         "at": "2026-12-14T10:53:49Z",
         "reason": "completed",
@@ -1865,9 +1865,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2105,14 +2105,14 @@
       "packaged": "14.44.35211.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
       "script": "New-VcRedist2015+Package.ps1",
       "issue": null,
-      "contentLength": 13953392,
-      "etag": "\"0x10BF8B899F7ECDE13007C6B8EADE25FE81C84332D9C122149462D213DF0E37C7\"",
-      "lastModified": "Tue, 01 Dec 2026 05:07:37 GMT"
+      "contentLength": 25635768,
+      "etag": "\"0x7BCF1391B60C10E3084FA59A72E7FE22590B37EB06FA8F77F6AABB287096E88F\"",
+      "lastModified": "Tue, 01 Dec 2026 05:08:27 GMT"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
@@ -2772,12 +2772,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-14T19:41:58Z",
-      "lastError": "The remote server returned an error: (502) Bad Gateway."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -3090,12 +3090,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T22:18:30Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
