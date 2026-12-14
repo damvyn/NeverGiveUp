@@ -2772,12 +2772,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T19:41:58Z",
+      "lastError": "The remote server returned an error: (502) Bad Gateway."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
