@@ -1,11 +1,7 @@
 name: Version check
 
 on:
-  schedule:
-    # Times are UTC. Mon-Fri every 3 h 06:23-18:23 in UTC+2 (07:23-19:23 in summer time); no weekend runs.
-    # Minute 23, not 0: GitHub delays or drops scheduled runs at the top of the hour (high load).
-    # Monday 06:23 picks up everything released over the weekend.
-    - cron: '23 4,7,10,13,16 * * 1-5'
+  # No schedule here: an external scheduler starts the workflow through workflow_dispatch (see README.md).
   workflow_dispatch:
     inputs:
       include:
@@ -84,11 +80,6 @@ jobs:
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
             git commit -m "State: $(Get-Date -AsUTC -Format 'yyyy-MM-dd HH:mm') UTC"
-          }
-          else {
-            # GitHub disables scheduled workflows of public repos after 60 days without activity
-            $last = [datetime](git log -1 --format=%cI)
-            if ((Get-Date) - $last -gt [timespan]::FromDays(45)) { git commit --allow-empty -m 'Keep-alive' }
           }
           git push
           if ($LASTEXITCODE -ne 0) {
