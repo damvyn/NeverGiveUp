@@ -1853,9 +1853,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2124,15 +2124,21 @@
       "vendor": "Vim",
       "latestSince": "2026-12-11T13:20:17Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "9.2.1514",
-      "packaged": "9.2.1499",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "9.2.1514",
+      "packagedSince": "2026-12-14T14:05:13Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1514/gvim_9.2.1514_x64.exe",
       "httpStatus": 200,
       "product": "Vim",
       "script": "New-VimPackage.ps1",
-      "issue": 14
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 14,
+        "version": "9.2.1514",
+        "reason": "completed",
+        "at": "2026-12-14T14:05:13Z"
+      }
     },
     "New-VlcPackage.ps1|VLC Media Player": {
       "track": "",
@@ -2754,10 +2760,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-14T14:12:35Z",
+      "lastError": "The remote server returned an error: (503) Server Unavailable."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -2784,12 +2792,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T14:12:35Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3070,12 +3078,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-14T14:04:50Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
