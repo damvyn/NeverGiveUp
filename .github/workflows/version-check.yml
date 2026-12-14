@@ -2,8 +2,10 @@ name: Version check
 
 on:
   schedule:
-    # TEMPORARY: probe whether GitHub emits scheduled workflow runs (minimum supported interval is 5 minutes).
-    - cron: '*/5 * * * *'
+    # Times are UTC. Mon-Fri every 3 h 06:23-18:23 in UTC+2 (07:23-19:23 in summer time); no weekend runs.
+    # Minute 23, not 0: GitHub delays or drops scheduled runs at the top of the hour (high load).
+    # Monday 06:23 picks up everything released over the weekend.
+    - cron: '23 4,7,10,13,16 * * 1-5'
   workflow_dispatch:
     inputs:
       include:
@@ -23,15 +25,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  schedule-probe:
-    if: github.event_name == 'schedule'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Confirm scheduled trigger
-        run: echo "Scheduled workflow fired at $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
-
   check:
-    if: github.event_name != 'schedule'
     runs-on: windows-latest
     timeout-minutes: 120
     steps:
