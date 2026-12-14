@@ -3,19 +3,19 @@
   "products": {
     "New-3DxWarePackage.ps1|3DxWare": {
       "track": "",
-      "latest": "10.9.9.721",
+      "latest": "10.9.16.13",
       "vendor": "3Dconnexion",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "10.9.16.13",
       "packaged": "10.9.9.721",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.3dconnexion.com/drivers/win/10-9-9_11E91773/3DxWare64_v10-9-9_b721.exe",
+      "downloadUrl": "https://download.3dconnexion.com/drivers/win/10-9-16_A701EA31/3DxWare64_v10-9-16_b13.exe",
       "httpStatus": 200,
       "product": "3DxWare",
       "script": "New-3DxWarePackage.ps1",
-      "issue": null
+      "issue": 25
     },
     "New-7ZipPackage.ps1|7-Zip": {
       "track": "",
@@ -360,19 +360,19 @@
     },
     "New-CitrixWorkspacePackage.ps1|Citrix Workspace App": {
       "track": "",
-      "latest": "26.3.20.31",
+      "latest": "26.10.0.31",
       "vendor": "Citrix",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26.10.0.31",
       "packaged": "26.3.20.31",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp26.3.20.31.exe",
+      "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_26.10.0.31.exe",
       "httpStatus": 200,
       "product": "Citrix Workspace App",
       "script": "New-CitrixWorkspacePackage.ps1",
-      "issue": null
+      "issue": 26
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
       "track": "",
@@ -927,19 +927,19 @@
     },
     "New-HeidiSQLPackage.ps1|HeidiSQL": {
       "track": "",
-      "latest": "12.14.0.7164",
+      "latest": "12.23.0.7453",
       "vendor": "Heidi SQL",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "12.23.0.7453",
       "packaged": "12.14.0.7164",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.14.0.7164/HeidiSQL_12.14.0.7165_Setup.exe",
+      "downloadUrl": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
       "httpStatus": 200,
       "product": "HeidiSQL",
       "script": "New-HeidiSQLPackage.ps1",
-      "issue": null
+      "issue": 27
     },
     "New-ImageGlassPackage.ps1|ImageGlass": {
       "track": "",
@@ -1239,19 +1239,19 @@
     },
     "New-OmnissaHorizonClient.ps1|Horizon Client": {
       "track": "",
-      "latest": "8.16.0",
+      "latest": "8.20.1",
       "vendor": "Omnissa",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "8.20.1",
       "packaged": "8.16.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download3.omnissa.com/software/CART26FQ2_WIN_2506/Omnissa-Horizon-Client-2506-8.16.0-16560451995.exe",
+      "downloadUrl": "https://download3.omnissa.com/software/CART27FQ3_WIN_2609.1/Omnissa-Horizon-Client-2609-8.20.1-47112793152.exe",
       "httpStatus": 200,
       "product": "Horizon Client",
       "script": "New-OmnissaHorizonClient.ps1",
-      "issue": null
+      "issue": 28
     },
     "New-OneDrivePackage.ps1|OneDrive": {
       "track": "",
@@ -1865,9 +1865,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2008,19 +2008,19 @@
     },
     "New-TotalCMDPackage.ps1|Total Commander": {
       "track": "",
-      "latest": "11.58",
+      "latest": "11.58.1",
       "vendor": "Christian Ghisler",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "11.58.1",
       "packaged": "11.58",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://totalcommander.ch/1158/tcmd1158x64.exe",
+      "downloadUrl": "https://totalcommander.ch/115801/tcmd115801x64.exe",
       "httpStatus": 200,
       "product": "Total Commander",
       "script": "New-TotalCMDPackage.ps1",
-      "issue": null
+      "issue": 29
     },
     "New-UltiMakerCuraPackage.ps1|Ultimaker Cura": {
       "track": "",
@@ -2105,14 +2105,14 @@
       "packaged": "14.44.35211.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
       "script": "New-VcRedist2015+Package.ps1",
       "issue": null,
-      "contentLength": 25635768,
-      "etag": "\"0x7BCF1391B60C10E3084FA59A72E7FE22590B37EB06FA8F77F6AABB287096E88F\"",
-      "lastModified": "Tue, 01 Dec 2026 05:08:27 GMT"
+      "contentLength": 13953392,
+      "etag": "\"0x82DB3E3321CD19FB6527392B1B722C41E4BBCC55F1159D0EB018E339DA9FAAE7\"",
+      "lastModified": "Fri, 11 Dec 2026 09:00:59 GMT"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
@@ -2413,6 +2413,73 @@
       "contentLength": 206764032,
       "etag": "\"1c941a4235aec86c4f406f2849609e87-25\"",
       "lastModified": "Mon, 30 Nov 2026 04:11:45 GMT"
+    },
+    "Test-BulkRenameUtilityPackage.ps1|Bulk Rename Utility": {
+      "issue": null,
+      "latestSince": "2026-12-14T23:05:47Z",
+      "httpStatus": 200,
+      "vendor": "TGRMN Software",
+      "linkResult": "OK",
+      "latest": "4.1.0.1",
+      "script": "Test-BulkRenameUtilityPackage.ps1",
+      "firstSeen": "2026-12-14T23:05:47Z",
+      "packagedSince": "2026-12-14T23:05:47Z",
+      "product": "Bulk Rename Utility",
+      "downloadUrl": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe",
+      "track": "",
+      "packaged": "4.1.0.1",
+      "issueVersion": null
+    },
+    "Test-ProarcPackage.ps1|Proarc Desktop Client": {
+      "issue": null,
+      "latestSince": "2026-12-14T23:05:47Z",
+      "httpStatus": 200,
+      "vendor": "Ascertra",
+      "linkResult": "OK",
+      "latest": "7.16.715.0",
+      "script": "Test-ProarcPackage.ps1",
+      "firstSeen": "2026-12-14T23:05:47Z",
+      "packagedSince": "2026-12-14T23:05:47Z",
+      "product": "Proarc Desktop Client",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797290556&P2=404&P3=2&P4=IR2NPBgVzCFUUvCxRT6JtL%2bpdRotElku9jeuq8fkcpHWdnNYdulYRzwR%2b%2b2pAV%2fEwcrRmvL2r6IEe%2bvetGjwNw%3d%3d",
+      "track": "",
+      "packaged": "7.16.715.0",
+      "issueVersion": null
+    },
+    "Test-SQLiteODBCDriverPackage.ps1|SQLite ODBC Driver": {
+      "issue": null,
+      "latestSince": "2026-12-14T23:05:47Z",
+      "httpStatus": 200,
+      "vendor": "SQLite",
+      "linkResult": "OK",
+      "latest": "0.99991",
+      "script": "Test-SQLiteODBCDriverPackage.ps1",
+      "firstSeen": "2026-12-14T23:05:47Z",
+      "packagedSince": "2026-12-14T23:05:47Z",
+      "product": "SQLite ODBC Driver",
+      "downloadUrl": "http://www.ch-werner.de/sqliteodbc/sqliteodbc_w64.exe",
+      "track": "",
+      "packaged": "0.99991",
+      "issueVersion": null
+    },
+    "Test-StrataBugsPackage.ps1|StrataBugs": {
+      "issue": null,
+      "lastModified": "Wed, 09 Dec 2026 10:34:48 GMT",
+      "latestSince": "2026-12-14T23:05:47Z",
+      "httpStatus": 200,
+      "vendor": "StrataData",
+      "linkResult": "OK",
+      "contentLength": 158552064,
+      "latest": "3.0.113",
+      "script": "Test-StrataBugsPackage.ps1",
+      "firstSeen": "2026-12-14T23:05:47Z",
+      "packagedSince": "2026-12-14T23:05:47Z",
+      "product": "StrataBugs",
+      "downloadUrl": "https://www.stratadata.co.uk/StrataBugs/v3.0/install/StrataBugs3-0_x64.msi",
+      "track": "",
+      "etag": "\"9735000-6623102134200\"",
+      "packaged": "3.0.113",
+      "issueVersion": null
     },
     "Test-TesseractOCRPackage.ps1|Tesseract-OCR": {
       "script": "Test-TesseractOCRPackage.ps1",
@@ -3090,12 +3157,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-14T22:18:30Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
@@ -3270,6 +3337,38 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "Test-BulkRenameUtilityPackage.ps1": {
+      "brokenIssue": null,
+      "failCount": 0,
+      "muted": false,
+      "lastResult": "OK"
+    },
+    "Test-ProarcPackage.ps1": {
+      "brokenIssue": null,
+      "failCount": 0,
+      "muted": false,
+      "lastResult": "OK"
+    },
+    "Test-SnowflakeODBCDriverPackage.ps1": {
+      "failCount": 1,
+      "lastResult": "Fail",
+      "lastError": "odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi not found in the repository",
+      "failingSince": "2026-12-14T23:05:47Z",
+      "brokenIssue": null,
+      "muted": false
+    },
+    "Test-SQLiteODBCDriverPackage.ps1": {
+      "brokenIssue": null,
+      "failCount": 0,
+      "muted": false,
+      "lastResult": "OK"
+    },
+    "Test-StrataBugsPackage.ps1": {
+      "brokenIssue": null,
+      "failCount": 0,
+      "muted": false,
+      "lastResult": "OK"
     },
     "Test-TesseractOCRPackage.ps1": {
       "muted": false,
