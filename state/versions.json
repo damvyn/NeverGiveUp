@@ -380,15 +380,21 @@
       "vendor": "Anthropic, PBC",
       "latestSince": "2026-12-11T22:24:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.1.346",
-      "packaged": "2.1.341",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2.1.346",
+      "packagedSince": "2026-12-14T10:53:49Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.346/win32-x64/claude.exe",
       "httpStatus": 200,
       "product": "Claude Code",
       "script": "New-ClaudeCodePakage.ps1",
-      "issue": 8
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-14T10:53:49Z",
+        "reason": "completed",
+        "version": "2.1.346",
+        "issue": 8
+      }
     },
     "New-ClaudeDesktopPackage.ps1|Claude Desktop": {
       "track": "",
@@ -452,19 +458,19 @@
     },
     "New-CSBrowserPackage.ps1|CS Browser": {
       "track": "",
-      "latest": "13.6.9",
+      "latest": "13.7.9",
       "vendor": "Netsdk Software FZE",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-14T14:04:50Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "13.7.9",
       "packaged": "13.6.9",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://s3browser.com/download/s3browser-13-6-9.msi",
+      "downloadUrl": "https://s3browser.com/download/s3browser-13-7-9.msi",
       "httpStatus": 200,
       "product": "CS Browser",
       "script": "New-CSBrowserPackage.ps1",
-      "issue": null
+      "issue": 21
     },
     "New-CutePDFWriterPackage.ps1|CutePDF Writer": {
       "track": "",
@@ -1847,9 +1853,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3064,12 +3070,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-14T14:04:50Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
