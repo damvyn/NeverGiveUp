@@ -1582,7 +1582,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797308320&P2=404&P3=2&P4=UCvx38VLUvwF6dzjgr5Tx3%2bsAruI%2b4MPrdrl5lZrhk4%2fvTt0Oe5eU6jLjwOSzGMQQuVu4htjGGiZ1VuODCLGPw%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797319103&P2=404&P3=2&P4=b9%2fdHl4Rgi%2b7wzseWtz%2fnhof6LM%2bKxymDlwFvLS5vnDkXGmT025dgMA3zH5eYmua4X86Z7QWasopCrsZY2yzQQ%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2588,12 +2588,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-15T04:03:08Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2748,12 +2748,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-15T04:03:08Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2928,12 +2928,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-15T04:03:08Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
