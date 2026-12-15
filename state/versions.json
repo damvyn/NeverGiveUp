@@ -1582,7 +1582,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797295794&P2=404&P3=2&P4=JukD5x7FYfh24T3pj6C%2bEjuQWEQT6ulCt49kTpmiuKt5kI%2bt623x6dAqW767HXnIM4hoWb0DPy%2bYpPsqvbtt7w%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797308320&P2=404&P3=2&P4=UCvx38VLUvwF6dzjgr5Tx3%2bsAruI%2b4MPrdrl5lZrhk4%2fvTt0Oe5eU6jLjwOSzGMQQuVu4htjGGiZ1VuODCLGPw%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2217,19 +2217,19 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
-      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
       "latest": "14.52.37025.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-VcRedist2015+Package.ps1",
-      "contentLength": 18863152,
+      "contentLength": 6917368,
       "vendor": "Microsoft",
       "track": "14.52.37025.0",
       "issueVersion": null,
       "packagedSince": "2026-12-15T00:34:24Z",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
-      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
       "packaged": "14.52.37025.0"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
@@ -2588,12 +2588,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-15T04:03:08Z",
+      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2748,12 +2748,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-15T04:03:08Z",
+      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2928,12 +2928,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-15T04:03:08Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3175,8 +3175,8 @@
       "muted": false,
       "lastError": "odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi not found in the repository",
       "failingSince": "2026-12-15T00:34:24Z",
-      "brokenIssue": null,
-      "failCount": 1,
+      "brokenIssue": 31,
+      "failCount": 2,
       "lastResult": "Fail"
     },
     "New-SourceTreePackage.ps1": {
