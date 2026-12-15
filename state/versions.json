@@ -728,11 +728,11 @@
     },
     "New-FirefoxPackage.ps1|Firefox Quantum": {
       "track": "",
-      "latest": "162.0",
+      "latest": "162.0.1",
       "vendor": "Mozilla",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-15T15:31:46Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "162.0.1",
       "packaged": "162.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
@@ -740,7 +740,7 @@
       "httpStatus": 200,
       "product": "Firefox Quantum",
       "script": "New-FirefoxPackage.ps1",
-      "issue": null
+      "issue": 33
     },
     "New-FlameshotPackage.ps1|Flameshot": {
       "track": "",
@@ -1612,7 +1612,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797340683&P2=404&P3=2&P4=X0vavpKTRZgRzZX%2bA4GZNhKPOUs8VWJpAUD18VdVJ9GCmxRr7X9Wn4AiMh3n5i3TLnySoUaNLaWKKFeMaFJ4Sg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797349693&P2=404&P3=2&P4=Xn8xlOZ2Xzt88NQSb0EKCLZi4eHvT7jir2b6Oif0AMAaa%2b7gIh2AxFRw7320hBgRBZub40MuWqHDEfbm6F5frQ%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1789,6 +1789,22 @@
       "product": "Snagit",
       "script": "New-SnagItPackage.ps1",
       "issue": null
+    },
+    "New-SnowflakeODBCDriverPackage.ps1|Snowflake ODBC Driver": {
+      "firstSeen": "2026-12-15T15:31:46Z",
+      "packagedSince": "2026-12-15T15:31:46Z",
+      "issue": null,
+      "issueVersion": null,
+      "script": "New-SnowflakeODBCDriverPackage.ps1",
+      "track": "",
+      "latest": "3.22.0",
+      "packaged": "3.22.0",
+      "httpStatus": 200,
+      "downloadUrl": "https://sfc-repo.azure.snowflakecomputing.com/odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi",
+      "latestSince": "2026-12-15T15:31:46Z",
+      "vendor": "Snowflake",
+      "linkResult": "OK",
+      "product": "Snowflake ODBC Driver"
     },
     "New-SourceTreePackage.ps1|Sourcetree": {
       "track": "",
@@ -2003,11 +2019,11 @@
     },
     "New-TeamViewerPackage.ps1|TeamViewer": {
       "track": "",
-      "latest": "15.84.8",
+      "latest": "15.85.3",
       "vendor": "TeamViewer",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-15T15:31:46Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "15.85.3",
       "packaged": "15.84.8",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
@@ -2015,10 +2031,10 @@
       "httpStatus": 200,
       "product": "TeamViewer",
       "script": "New-TeamViewerPackage.ps1",
-      "issue": null,
-      "contentLength": 77977512,
-      "etag": "\"0x8DF56BD55A160A4\"",
-      "lastModified": "Thu, 10 Dec 2026 12:58:49 GMT"
+      "issue": 34,
+      "contentLength": 78697064,
+      "etag": "\"0x8DF5AB415F38DA5\"",
+      "lastModified": "Tue, 15 Dec 2026 14:02:41 GMT"
     },
     "New-TeraCopyPackage.ps1|TeraCopy": {
       "track": "",
@@ -2253,19 +2269,19 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
-      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
       "latest": "14.52.37025.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-VcRedist2015+Package.ps1",
-      "contentLength": 18863152,
+      "contentLength": 6917368,
       "vendor": "Microsoft",
       "track": "14.52.37025.0",
       "issueVersion": null,
       "packagedSince": "2026-12-15T00:34:24Z",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
-      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
       "packaged": "14.52.37025.0"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
@@ -3209,11 +3225,11 @@
     },
     "New-SnowflakeODBCDriverPackage.ps1": {
       "muted": false,
-      "lastError": "odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi not found in the repository",
-      "failingSince": "2026-12-15T00:34:24Z",
-      "brokenIssue": 31,
-      "failCount": 2,
-      "lastResult": "Fail"
+      "lastError": null,
+      "failingSince": null,
+      "brokenIssue": null,
+      "failCount": 0,
+      "lastResult": "OK"
     },
     "New-SourceTreePackage.ps1": {
       "lastResult": "OK",
@@ -3278,8 +3294,8 @@
     "New-TeamsClassicPackage.ps1": {
       "lastResult": "Fail",
       "muted": false,
-      "brokenIssue": null,
-      "failCount": 1,
+      "brokenIssue": 35,
+      "failCount": 2,
       "failingSince": "2026-12-15T13:02:41Z",
       "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
