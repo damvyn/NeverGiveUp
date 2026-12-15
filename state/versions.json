@@ -470,15 +470,15 @@
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
       "track": "",
-      "latest": "1.0.126",
+      "latest": "1.0.127",
       "vendor": "GitHub",
-      "latestSince": "2026-12-14T17:05:56Z",
+      "latestSince": "2026-12-15T13:02:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.0.126",
+      "issueVersion": "1.0.127",
       "packaged": "1.0.125",
       "packagedSince": "2026-12-14T07:33:40Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.126/copilot-win32-x64.zip",
+      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-x64.zip",
       "httpStatus": 200,
       "product": "Copilot CLI",
       "script": "New-CopilotCliPackage.ps1",
@@ -1612,7 +1612,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797329904&P2=404&P3=2&P4=mIP2158cItdAYsjvPEaFU3UBWQwYMUGplYXQVP5h5JNv5KhcDEFlBIuFGpTrwNvDMNkJiVNCvW2wERhclOS6wA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797340683&P2=404&P3=2&P4=X0vavpKTRZgRzZX%2bA4GZNhKPOUs8VWJpAUD18VdVJ9GCmxRr7X9Wn4AiMh3n5i3TLnySoUaNLaWKKFeMaFJ4Sg%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1962,9 +1962,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2356,19 +2356,19 @@
     },
     "New-VSCodePackage.ps1|Visual Studio Code": {
       "track": "",
-      "latest": "1.150.0",
+      "latest": "1.151.0",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-15T13:02:41Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "1.151.0",
       "packaged": "1.150.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/VSCodeSetup-x64-1.150.0.exe",
+      "downloadUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/VSCodeSetup-x64-1.151.0.exe",
       "httpStatus": 200,
       "product": "Visual Studio Code",
       "script": "New-VSCodePackage.ps1",
-      "issue": null
+      "issue": 32
     },
     "New-VTEverythingPackage.ps1|Everything": {
       "track": "",
@@ -2932,12 +2932,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-15T10:03:25Z",
-      "lastError": "The remote server returned an error: (403) Forbidden."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -3276,12 +3276,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-15T13:02:41Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
