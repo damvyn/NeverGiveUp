@@ -310,6 +310,22 @@
       "etag": "\"0d4daa2ebeae664d723756465d0cbbf2-2\"",
       "lastModified": "Thu, 23 Apr 2026 11:56:25 GMT"
     },
+    "New-BulkRenameUtilityPackage.ps1|Bulk Rename Utility": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe",
+      "latest": "4.1.0.1",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-BulkRenameUtilityPackage.ps1",
+      "vendor": "TGRMN Software",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "Bulk Rename Utility",
+      "packaged": "4.1.0.1"
+    },
     "New-Chrome32bitPackage.ps1|Chrome": {
       "track": "",
       "latest": "159.0.8154.59",
@@ -1478,11 +1494,11 @@
     },
     "New-PowerBIPackage.ps1|PowerBI Desktop": {
       "track": "",
-      "latest": "2.160.1233.0",
+      "latest": "2.161.732.0",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-15T00:34:24Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.161.732.0",
       "packaged": "2.160.1233.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
@@ -1490,10 +1506,10 @@
       "httpStatus": 200,
       "product": "PowerBI Desktop",
       "script": "New-PowerBIPackage.ps1",
-      "issue": null,
-      "contentLength": 720272112,
-      "etag": "\"0x800BC95B770763F2A8F9163636481699B60629E0604FED7160C57C1251C1D963\"",
-      "lastModified": "Tue, 08 Dec 2026 18:35:28 GMT"
+      "issue": 30,
+      "contentLength": 653453112,
+      "etag": "\"0xBC5DEEB8A9BF4ED48E651FECB4934FA01158C2B02BC393D6DA288DA35B0A6B10\"",
+      "lastModified": "Mon, 14 Dec 2026 23:15:27 GMT"
     },
     "New-PowerBIReportBuilderPackage.ps1|PowerBI Report Builder": {
       "vendor": "Microsoft",
@@ -1561,6 +1577,22 @@
       "product": "Power Toys",
       "script": "New-PowerToysPackage.ps1",
       "issue": null
+    },
+    "New-ProarcPackage.ps1|Proarc Desktop Client": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797295794&P2=404&P3=2&P4=JukD5x7FYfh24T3pj6C%2bEjuQWEQT6ulCt49kTpmiuKt5kI%2bt623x6dAqW767HXnIM4hoWb0DPy%2bYpPsqvbtt7w%3d%3d",
+      "latest": "7.16.715.0",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-ProarcPackage.ps1",
+      "vendor": "Ascertra",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "Proarc Desktop Client",
+      "packaged": "7.16.715.0"
     },
     "New-PuTTyPackageX64.ps1|PuTTY": {
       "track": "",
@@ -1760,6 +1792,22 @@
       "script": "New-SpyderIDE.ps1",
       "issue": null
     },
+    "New-SQLiteODBCDriverPackage.ps1|SQLite ODBC Driver": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "http://www.ch-werner.de/sqliteodbc/sqliteodbc_w64.exe",
+      "latest": "0.99991",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-SQLiteODBCDriverPackage.ps1",
+      "vendor": "SQLite",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "SQLite ODBC Driver",
+      "packaged": "0.99991"
+    },
     "New-SQLODBCDriver17Package.ps1|ODBC Driver 17 for SQL Server": {
       "track": "",
       "latest": "17.12.1.1",
@@ -1823,6 +1871,25 @@
       "product": "OLE DB Driver 19 for SQL Server",
       "script": "New-SQLOLEDBDriver19Package.ps1",
       "issue": null
+    },
+    "New-StrataBugsPackage.ps1|StrataBugs": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://www.stratadata.co.uk/StrataBugs/v3.0/install/StrataBugs3-0_x64.msi",
+      "etag": "\"9735000-6623102134200\"",
+      "latest": "3.0.113",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-StrataBugsPackage.ps1",
+      "contentLength": 158552064,
+      "vendor": "StrataData",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "StrataBugs",
+      "lastModified": "Wed, 09 Dec 2026 10:34:48 GMT",
+      "packaged": "3.0.113"
     },
     "New-StrawberryPerlPackage.ps1|Strawberry Perl": {
       "track": "",
@@ -1941,6 +2008,22 @@
       "contentLength": 15405824,
       "etag": "\"aece40e7065495432ef344c98f8df5d6\"",
       "lastModified": "Sat, 10 Oct 2026 14:11:05 GMT"
+    },
+    "New-TesseractOCRPackage.ps1|Tesseract-OCR": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+      "latest": "5.5.3.20260724",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-TesseractOCRPackage.ps1",
+      "vendor": "Tesseract-OCR community",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "Tesseract-OCR",
+      "packaged": "5.5.3.20260724"
     },
     "New-ThunderbirdESRPackage.ps1|Thunderbird ESR": {
       "track": "",
@@ -2076,6 +2159,22 @@
       "etag": "\"4f912a978ce147866b6004a777aba4be\"",
       "lastModified": "Thu, 29 Oct 2026 12:41:36 GMT"
     },
+    "New-VCFPowerCLIPackage.ps1|VCF PowerCLI": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://www.powershellgallery.com/api/v2/package/VCF.PowerCLI/9.1.2.25952617",
+      "latest": "9.1.2.25952617",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-VCFPowerCLIPackage.ps1",
+      "vendor": "Vmware",
+      "track": "",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 206,
+      "product": "VCF PowerCLI",
+      "packaged": "9.1.2.25952617"
+    },
     "New-VcRedist2015+Package.ps1|Visual C++ Redistributable": {
       "httpStatus": 200,
       "issue": null,
@@ -2113,6 +2212,25 @@
       "contentLength": 13953392,
       "etag": "\"0x82DB3E3321CD19FB6527392B1B722C41E4BBCC55F1159D0EB018E339DA9FAAE7\"",
       "lastModified": "Fri, 11 Dec 2026 09:00:59 GMT"
+    },
+    "New-VcRedist2015+Package.ps1|Visual C++ Redistributable|14.52.37025.0": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "latest": "14.52.37025.0",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-VcRedist2015+Package.ps1",
+      "contentLength": 18863152,
+      "vendor": "Microsoft",
+      "track": "14.52.37025.0",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "Visual C++ Redistributable",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "packaged": "14.52.37025.0"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
@@ -2280,6 +2398,22 @@
       "script": "New-WindowsDesktopRuntimePackage.ps1",
       "issue": null
     },
+    "New-WindowsDesktopRuntimePackage.ps1|Windows Desktop Runtime|11": {
+      "latestSince": "2026-12-15T00:34:24Z",
+      "linkResult": "OK",
+      "issue": null,
+      "downloadUrl": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.1/windowsdesktop-runtime-11.0.1-win-x64.exe",
+      "latest": "11.0.1",
+      "firstSeen": "2026-12-15T00:34:24Z",
+      "script": "New-WindowsDesktopRuntimePackage.ps1",
+      "vendor": "Microsoft",
+      "track": "11",
+      "issueVersion": null,
+      "packagedSince": "2026-12-15T00:34:24Z",
+      "httpStatus": 200,
+      "product": "Windows Desktop Runtime",
+      "packaged": "11.0.1"
+    },
     "New-WindowsDesktopRuntimePackage.ps1|Windows Desktop Runtime|8": {
       "track": "8",
       "latest": "8.0.34",
@@ -2413,89 +2547,6 @@
       "contentLength": 206764032,
       "etag": "\"1c941a4235aec86c4f406f2849609e87-25\"",
       "lastModified": "Mon, 30 Nov 2026 04:11:45 GMT"
-    },
-    "Test-BulkRenameUtilityPackage.ps1|Bulk Rename Utility": {
-      "issue": null,
-      "latestSince": "2026-12-14T23:05:47Z",
-      "httpStatus": 200,
-      "vendor": "TGRMN Software",
-      "linkResult": "OK",
-      "latest": "4.1.0.1",
-      "script": "Test-BulkRenameUtilityPackage.ps1",
-      "firstSeen": "2026-12-14T23:05:47Z",
-      "packagedSince": "2026-12-14T23:05:47Z",
-      "product": "Bulk Rename Utility",
-      "downloadUrl": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe",
-      "track": "",
-      "packaged": "4.1.0.1",
-      "issueVersion": null
-    },
-    "Test-ProarcPackage.ps1|Proarc Desktop Client": {
-      "issue": null,
-      "latestSince": "2026-12-14T23:05:47Z",
-      "httpStatus": 200,
-      "vendor": "Ascertra",
-      "linkResult": "OK",
-      "latest": "7.16.715.0",
-      "script": "Test-ProarcPackage.ps1",
-      "firstSeen": "2026-12-14T23:05:47Z",
-      "packagedSince": "2026-12-14T23:05:47Z",
-      "product": "Proarc Desktop Client",
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797290556&P2=404&P3=2&P4=IR2NPBgVzCFUUvCxRT6JtL%2bpdRotElku9jeuq8fkcpHWdnNYdulYRzwR%2b%2b2pAV%2fEwcrRmvL2r6IEe%2bvetGjwNw%3d%3d",
-      "track": "",
-      "packaged": "7.16.715.0",
-      "issueVersion": null
-    },
-    "Test-SQLiteODBCDriverPackage.ps1|SQLite ODBC Driver": {
-      "issue": null,
-      "latestSince": "2026-12-14T23:05:47Z",
-      "httpStatus": 200,
-      "vendor": "SQLite",
-      "linkResult": "OK",
-      "latest": "0.99991",
-      "script": "Test-SQLiteODBCDriverPackage.ps1",
-      "firstSeen": "2026-12-14T23:05:47Z",
-      "packagedSince": "2026-12-14T23:05:47Z",
-      "product": "SQLite ODBC Driver",
-      "downloadUrl": "http://www.ch-werner.de/sqliteodbc/sqliteodbc_w64.exe",
-      "track": "",
-      "packaged": "0.99991",
-      "issueVersion": null
-    },
-    "Test-StrataBugsPackage.ps1|StrataBugs": {
-      "issue": null,
-      "lastModified": "Wed, 09 Dec 2026 10:34:48 GMT",
-      "latestSince": "2026-12-14T23:05:47Z",
-      "httpStatus": 200,
-      "vendor": "StrataData",
-      "linkResult": "OK",
-      "contentLength": 158552064,
-      "latest": "3.0.113",
-      "script": "Test-StrataBugsPackage.ps1",
-      "firstSeen": "2026-12-14T23:05:47Z",
-      "packagedSince": "2026-12-14T23:05:47Z",
-      "product": "StrataBugs",
-      "downloadUrl": "https://www.stratadata.co.uk/StrataBugs/v3.0/install/StrataBugs3-0_x64.msi",
-      "track": "",
-      "etag": "\"9735000-6623102134200\"",
-      "packaged": "3.0.113",
-      "issueVersion": null
-    },
-    "Test-TesseractOCRPackage.ps1|Tesseract-OCR": {
-      "script": "Test-TesseractOCRPackage.ps1",
-      "latestSince": "2026-12-11T17:12:42Z",
-      "firstSeen": "2026-12-11T17:12:42Z",
-      "issueVersion": null,
-      "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe",
-      "linkResult": "OK",
-      "product": "Tesseract-OCR",
-      "track": "",
-      "issue": null,
-      "httpStatus": 200,
-      "packaged": "5.5.3.20260724",
-      "vendor": "Tesseract-OCR community",
-      "packagedSince": "2026-12-11T17:12:42Z",
-      "latest": "5.5.3.20260724"
     }
   },
   "schema": 1,
@@ -2609,6 +2660,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-BulkRenameUtilityPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
     },
     "New-Chrome32bitPackage.ps1": {
       "lastResult": "OK",
@@ -3048,6 +3105,12 @@
       "brokenIssue": null,
       "failCount": 0
     },
+    "New-ProarcPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
+    },
     "New-PuTTyPackageX64.ps1": {
       "lastResult": "OK",
       "muted": false,
@@ -3108,6 +3171,14 @@
       "brokenIssue": null,
       "failCount": 0
     },
+    "New-SnowflakeODBCDriverPackage.ps1": {
+      "muted": false,
+      "lastError": "odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi not found in the repository",
+      "failingSince": "2026-12-15T00:34:24Z",
+      "brokenIssue": null,
+      "failCount": 1,
+      "lastResult": "Fail"
+    },
     "New-SourceTreePackage.ps1": {
       "lastResult": "OK",
       "muted": false,
@@ -3119,6 +3190,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-SQLiteODBCDriverPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
     },
     "New-SQLODBCDriver17Package.ps1": {
       "lastResult": "OK",
@@ -3143,6 +3220,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-StrataBugsPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
     },
     "New-StrawberryPerlPackage.ps1": {
       "lastResult": "OK",
@@ -3187,6 +3270,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-TesseractOCRPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
     },
     "New-ThunderbirdESRPackage.ps1": {
       "lastResult": "OK",
@@ -3235,6 +3324,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-VCFPowerCLIPackage.ps1": {
+      "muted": false,
+      "failCount": 0,
+      "lastResult": "OK",
+      "brokenIssue": null
     },
     "New-VcRedist2015+Package.ps1": {
       "lastResult": "OK",
@@ -3335,44 +3430,6 @@
     "New-ZoomVDIPortalPackage.ps1": {
       "lastResult": "OK",
       "muted": false,
-      "brokenIssue": null,
-      "failCount": 0
-    },
-    "Test-BulkRenameUtilityPackage.ps1": {
-      "brokenIssue": null,
-      "failCount": 0,
-      "muted": false,
-      "lastResult": "OK"
-    },
-    "Test-ProarcPackage.ps1": {
-      "brokenIssue": null,
-      "failCount": 0,
-      "muted": false,
-      "lastResult": "OK"
-    },
-    "Test-SnowflakeODBCDriverPackage.ps1": {
-      "failCount": 1,
-      "lastResult": "Fail",
-      "lastError": "odbc/win64/3.22.0/snowflake64_odbc-3.22.0.msi not found in the repository",
-      "failingSince": "2026-12-14T23:05:47Z",
-      "brokenIssue": null,
-      "muted": false
-    },
-    "Test-SQLiteODBCDriverPackage.ps1": {
-      "brokenIssue": null,
-      "failCount": 0,
-      "muted": false,
-      "lastResult": "OK"
-    },
-    "Test-StrataBugsPackage.ps1": {
-      "brokenIssue": null,
-      "failCount": 0,
-      "muted": false,
-      "lastResult": "OK"
-    },
-    "Test-TesseractOCRPackage.ps1": {
-      "muted": false,
-      "lastResult": "OK",
       "brokenIssue": null,
       "failCount": 0
     }
