@@ -7,15 +7,21 @@
       "vendor": "3Dconnexion",
       "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "10.9.16.13",
-      "packaged": "10.9.9.721",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "10.9.16.13",
+      "packagedSince": "2026-12-15T07:45:09Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.3dconnexion.com/drivers/win/10-9-16_A701EA31/3DxWare64_v10-9-16_b13.exe",
       "httpStatus": 200,
       "product": "3DxWare",
       "script": "New-3DxWarePackage.ps1",
-      "issue": 25
+      "issue": null,
+      "lastConfirmation": {
+        "version": "10.9.16.13",
+        "reason": "completed",
+        "issue": 25,
+        "at": "2026-12-15T07:45:09Z"
+      }
     },
     "New-7ZipPackage.ps1|7-Zip": {
       "track": "",
@@ -380,15 +386,21 @@
       "vendor": "Citrix",
       "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26.10.0.31",
-      "packaged": "26.3.20.31",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26.10.0.31",
+      "packagedSince": "2026-12-15T09:57:59Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_26.10.0.31.exe",
       "httpStatus": 200,
       "product": "Citrix Workspace App",
       "script": "New-CitrixWorkspacePackage.ps1",
-      "issue": 26
+      "issue": null,
+      "lastConfirmation": {
+        "version": "26.10.0.31",
+        "reason": "completed",
+        "issue": 26,
+        "at": "2026-12-15T09:57:59Z"
+      }
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
       "track": "",
@@ -947,15 +959,21 @@
       "vendor": "Heidi SQL",
       "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "12.23.0.7453",
-      "packaged": "12.14.0.7164",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "12.23.0.7453",
+      "packagedSince": "2026-12-15T07:46:05Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
       "httpStatus": 200,
       "product": "HeidiSQL",
       "script": "New-HeidiSQLPackage.ps1",
-      "issue": 27
+      "issue": null,
+      "lastConfirmation": {
+        "version": "12.23.0.7453",
+        "reason": "completed",
+        "issue": 27,
+        "at": "2026-12-15T07:46:05Z"
+      }
     },
     "New-ImageGlassPackage.ps1|ImageGlass": {
       "track": "",
@@ -1259,15 +1277,21 @@
       "vendor": "Omnissa",
       "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "8.20.1",
-      "packaged": "8.16.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "8.20.1",
+      "packagedSince": "2026-12-15T07:41:43Z",
       "linkResult": "OK",
       "downloadUrl": "https://download3.omnissa.com/software/CART27FQ3_WIN_2609.1/Omnissa-Horizon-Client-2609-8.20.1-47112793152.exe",
       "httpStatus": 200,
       "product": "Horizon Client",
       "script": "New-OmnissaHorizonClient.ps1",
-      "issue": 28
+      "issue": null,
+      "lastConfirmation": {
+        "version": "8.20.1",
+        "reason": "completed",
+        "issue": 28,
+        "at": "2026-12-15T07:41:43Z"
+      }
     },
     "New-OneDrivePackage.ps1|OneDrive": {
       "track": "",
@@ -1498,18 +1522,24 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-15T00:34:24Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.161.732.0",
-      "packaged": "2.160.1233.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2.161.732.0",
+      "packagedSince": "2026-12-15T07:41:45Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup_x64.exe",
       "httpStatus": 200,
       "product": "PowerBI Desktop",
       "script": "New-PowerBIPackage.ps1",
-      "issue": 30,
+      "issue": null,
       "contentLength": 653453112,
       "etag": "\"0xBC5DEEB8A9BF4ED48E651FECB4934FA01158C2B02BC393D6DA288DA35B0A6B10\"",
-      "lastModified": "Mon, 14 Dec 2026 23:15:27 GMT"
+      "lastModified": "Mon, 14 Dec 2026 23:15:27 GMT",
+      "lastConfirmation": {
+        "version": "2.161.732.0",
+        "reason": "completed",
+        "issue": 30,
+        "at": "2026-12-15T07:41:45Z"
+      }
     },
     "New-PowerBIReportBuilderPackage.ps1|PowerBI Report Builder": {
       "vendor": "Microsoft",
@@ -1582,7 +1612,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797319103&P2=404&P3=2&P4=b9%2fdHl4Rgi%2b7wzseWtz%2fnhof6LM%2bKxymDlwFvLS5vnDkXGmT025dgMA3zH5eYmua4X86Z7QWasopCrsZY2yzQQ%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797329904&P2=404&P3=2&P4=mIP2158cItdAYsjvPEaFU3UBWQwYMUGplYXQVP5h5JNv5KhcDEFlBIuFGpTrwNvDMNkJiVNCvW2wERhclOS6wA%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2095,15 +2125,21 @@
       "vendor": "Christian Ghisler",
       "latestSince": "2026-12-14T23:05:47Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "11.58.1",
-      "packaged": "11.58",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "11.58.1",
+      "packagedSince": "2026-12-15T07:41:44Z",
       "linkResult": "OK",
       "downloadUrl": "https://totalcommander.ch/115801/tcmd115801x64.exe",
       "httpStatus": 200,
       "product": "Total Commander",
       "script": "New-TotalCMDPackage.ps1",
-      "issue": 29
+      "issue": null,
+      "lastConfirmation": {
+        "version": "11.58.1",
+        "reason": "completed",
+        "issue": 29,
+        "at": "2026-12-15T07:41:44Z"
+      }
     },
     "New-UltiMakerCuraPackage.ps1|Ultimaker Cura": {
       "track": "",
@@ -2217,19 +2253,19 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-VcRedist2015+Package.ps1",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "vendor": "Microsoft",
       "track": "14.52.37025.0",
       "issueVersion": null,
       "packagedSince": "2026-12-15T00:34:24Z",
       "httpStatus": 200,
       "product": "Visual C++ Redistributable",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "packaged": "14.52.37025.0"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
@@ -2896,12 +2932,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-15T10:03:25Z",
+      "lastError": "The remote server returned an error: (403) Forbidden."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
