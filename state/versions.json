@@ -476,15 +476,15 @@
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
       "track": "",
-      "latest": "1.0.127",
+      "latest": "1.0.128",
       "vendor": "GitHub",
-      "latestSince": "2026-12-15T13:02:41Z",
+      "latestSince": "2026-12-16T16:02:19Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.0.127",
+      "issueVersion": "1.0.128",
       "packaged": "1.0.125",
       "packagedSince": "2026-12-14T07:33:40Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-x64.zip",
+      "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.128/copilot-win32-x64.zip",
       "httpStatus": 200,
       "product": "Copilot CLI",
       "script": "New-CopilotCliPackage.ps1",
@@ -1624,7 +1624,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797427110&P2=404&P3=2&P4=YzxTWAkSvT1iqwb4seAUmx1j8tSz%2fe6YbR%2fkQzDXqYbbu3GFoV2MmFFdNSB8yKQeE6%2br8ShELW6dLqcxUwbqxA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797437916&P2=404&P3=2&P4=U2D%2foutpy1fjXnC5qStGtpDhenI9CvoJ3fMzGjxF4F1cBLbDL7zUiQjkVWBf4Ehabv7jEHNrIdJRDKOs%2fGvhKg%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1992,7 +1992,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2238,6 +2238,25 @@
       "httpStatus": 206,
       "product": "VCF PowerCLI",
       "packaged": "9.1.2.25952617"
+    },
+    "New-VcRedistPackage.ps1|Visual C++ Redistributable": {
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "contentLength": 18863152,
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "track": "",
+      "issue": null,
+      "product": "Visual C++ Redistributable",
+      "latest": "14.52.37025.0",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "linkResult": "OK",
+      "latestSince": "2026-12-16T16:02:19Z",
+      "issueVersion": null,
+      "script": "New-VcRedistPackage.ps1",
+      "httpStatus": 200,
+      "packagedSince": "2026-12-16T16:02:19Z",
+      "packaged": "14.52.37025.0",
+      "firstSeen": "2026-12-16T16:02:19Z",
+      "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
       "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
@@ -3072,12 +3091,12 @@
       "failCount": 0
     },
     "New-PcPumpPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-16T16:02:19Z",
+      "lastError": "Cannot index into a null array."
     },
     "New-PDFsamBasicPackage.ps1": {
       "lastResult": "OK",
