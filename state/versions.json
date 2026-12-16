@@ -173,20 +173,20 @@
       "vendor": "Astral",
       "latestSince": "2026-12-16T04:01:51Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "0.13.16",
-      "packaged": "0.13.15",
-      "packagedSince": "2026-12-14T07:31:31Z",
+      "issueVersion": null,
+      "packaged": "0.13.16",
+      "packagedSince": "2026-12-16T08:27:17Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-pc-windows-msvc.zip",
       "httpStatus": 200,
       "product": "uv",
       "script": "New-AstralUVPackage.ps1",
-      "issue": 42,
+      "issue": null,
       "lastConfirmation": {
-        "at": "2026-12-14T07:31:31Z",
-        "version": "0.13.15",
-        "issue": 19,
-        "reason": "completed"
+        "issue": 42,
+        "version": "0.13.16",
+        "reason": "completed",
+        "at": "2026-12-16T08:27:17Z"
       }
     },
     "New-AutoHotkeyPackage.ps1|Autohotkey": {
@@ -368,17 +368,23 @@
       "script": "New-CiscoWebexPackage.ps1",
       "latestSince": "2026-12-16T04:01:51Z",
       "firstSeen": "2026-12-11T17:12:42Z",
-      "issueVersion": "46.12.0.36362",
+      "issueVersion": null,
       "downloadUrl": "https://binaries.webex.com/WebexDesktop-Win-64-Gold/20261208221730/Webex.msi",
       "linkResult": "OK",
       "product": "Webex Meetings",
       "track": "",
-      "issue": 43,
+      "issue": null,
       "httpStatus": 200,
-      "packaged": "46.11.0.36194",
+      "packaged": "46.12.0.36362",
       "vendor": "Cisco",
-      "packagedSince": "2026-12-11T17:12:42Z",
-      "latest": "46.12.0.36362"
+      "packagedSince": "2026-12-16T08:27:18Z",
+      "latest": "46.12.0.36362",
+      "lastConfirmation": {
+        "issue": 43,
+        "version": "46.12.0.36362",
+        "reason": "completed",
+        "at": "2026-12-16T08:27:18Z"
+      }
     },
     "New-CitrixWorkspacePackage.ps1|Citrix Workspace App": {
       "track": "",
@@ -430,20 +436,20 @@
       "vendor": "Anthropic, PBC",
       "latestSince": "2026-12-16T04:01:51Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "19.28495.1",
-      "packaged": "19.9903.1",
-      "packagedSince": "2026-12-14T14:14:38Z",
+      "issueVersion": null,
+      "packaged": "19.28495.1",
+      "packagedSince": "2026-12-16T08:27:19Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.claude.ai/releases/win32/x64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix",
       "httpStatus": 200,
       "product": "Claude Desktop",
       "script": "New-ClaudeDesktopPackage.ps1",
-      "issue": 44,
+      "issue": null,
       "lastConfirmation": {
+        "issue": 44,
+        "version": "19.28495.1",
         "reason": "completed",
-        "at": "2026-12-14T14:14:38Z",
-        "version": "19.9903.1",
-        "issue": 9
+        "at": "2026-12-16T08:27:19Z"
       }
     },
     "New-CodexPackage.ps1|Codex": {
@@ -452,20 +458,20 @@
       "vendor": "OpenAI",
       "latestSince": "2026-12-16T04:01:51Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "0.178.0",
-      "packaged": "0.177.4",
-      "packagedSince": "2026-12-14T07:31:31Z",
+      "issueVersion": null,
+      "packaged": "0.178.0",
+      "packagedSince": "2026-12-16T08:27:20Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
       "httpStatus": 200,
       "product": "Codex",
       "script": "New-CodexPackage.ps1",
-      "issue": 45,
+      "issue": null,
       "lastConfirmation": {
-        "at": "2026-12-14T07:31:31Z",
-        "version": "0.177.4",
-        "issue": 20,
-        "reason": "completed"
+        "issue": 45,
+        "version": "0.178.0",
+        "reason": "completed",
+        "at": "2026-12-16T08:27:20Z"
       }
     },
     "New-CopilotCliPackage.ps1|Copilot CLI": {
@@ -1618,7 +1624,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797405545&P2=404&P3=2&P4=Fn4DTtbUFu1Qq%2bP03jY%2be9ZzKhjhgji3tKaFOc2SpcCs%2bTNLFL08kIN1xG5Qvzl%2f3tx28Qp9BKNrjv6EKVaQsQ%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797416326&P2=404&P3=2&P4=UBw%2bZiZOKEOgI9OqlqrJ%2fRqiLFQFJZt6K4eBcHTcamPmIv0dhicDXiuZ6l1DeRbJicGXUHGPKEdUZWcMepr8Fw%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1986,7 +1992,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2652,12 +2658,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-16T07:02:50Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2812,12 +2818,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-16T07:02:50Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2960,12 +2966,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-16T10:02:35Z",
+      "lastError": "The remote server returned an error: (502) Bad Gateway."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -2992,12 +2998,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-16T07:02:50Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3104,12 +3110,12 @@
       "failCount": 0
     },
     "New-PcPumpPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-16T07:02:50Z",
-      "lastError": "Cannot index into a null array."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-PDFsamBasicPackage.ps1": {
       "lastResult": "OK",
