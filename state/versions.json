@@ -1618,7 +1618,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797394697&P2=404&P3=2&P4=K%2f4SgxYj2GEY1eyNUAu4TtlUr6A%2bNu%2bvcaByGSTkMzPKVwpvuh3LjWapL7w6Fqd9Z62uWT0QJghgP3yfPdJ0PA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797405545&P2=404&P3=2&P4=Fn4DTtbUFu1Qq%2bP03jY%2be9ZzKhjhgji3tKaFOc2SpcCs%2bTNLFL08kIN1xG5Qvzl%2f3tx28Qp9BKNrjv6EKVaQsQ%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1986,7 +1986,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2652,12 +2652,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-16T07:02:50Z",
+      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2812,12 +2812,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-16T07:02:50Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2992,12 +2992,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-16T07:02:50Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3104,10 +3104,12 @@
       "failCount": 0
     },
     "New-PcPumpPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-16T07:02:50Z",
+      "lastError": "Cannot index into a null array."
     },
     "New-PDFsamBasicPackage.ps1": {
       "lastResult": "OK",
