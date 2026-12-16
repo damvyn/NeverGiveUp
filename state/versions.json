@@ -414,20 +414,20 @@
       "vendor": "Anthropic, PBC",
       "latestSince": "2026-12-15T21:59:59Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.1.348",
-      "packaged": "2.1.346",
-      "packagedSince": "2026-12-14T10:53:49Z",
+      "issueVersion": null,
+      "packaged": "2.1.348",
+      "packagedSince": "2026-12-16T12:03:25Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.348/win32-x64/claude.exe",
       "httpStatus": 200,
       "product": "Claude Code",
       "script": "New-ClaudeCodePakage.ps1",
-      "issue": 24,
+      "issue": null,
       "lastConfirmation": {
-        "at": "2026-12-14T10:53:49Z",
-        "reason": "completed",
-        "version": "2.1.346",
-        "issue": 8
+        "at": "2026-12-16T12:03:25Z",
+        "issue": 24,
+        "version": "2.1.348",
+        "reason": "completed"
       }
     },
     "New-ClaudeDesktopPackage.ps1|Claude Desktop": {
@@ -1624,7 +1624,7 @@
       "latestSince": "2026-12-15T00:34:24Z",
       "linkResult": "OK",
       "issue": null,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797416326&P2=404&P3=2&P4=UBw%2bZiZOKEOgI9OqlqrJ%2fRqiLFQFJZt6K4eBcHTcamPmIv0dhicDXiuZ6l1DeRbJicGXUHGPKEdUZWcMepr8Fw%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5acb7d4b-80c1-4c22-9143-5dd783e9775d?P1=1797427110&P2=404&P3=2&P4=YzxTWAkSvT1iqwb4seAUmx1j8tSz%2fe6YbR%2fkQzDXqYbbu3GFoV2MmFFdNSB8yKQeE6%2br8ShELW6dLqcxUwbqxA%3d%3d",
       "latest": "7.16.715.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1992,7 +1992,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2045,8 +2045,8 @@
       "script": "New-TeamViewerPackage.ps1",
       "issue": 34,
       "contentLength": 78697064,
-      "etag": "\"0x8DF5AB415F38DA5\"",
-      "lastModified": "Tue, 15 Dec 2026 14:02:41 GMT"
+      "etag": "\"0x8DF5AB9D2ED00FA\"",
+      "lastModified": "Tue, 15 Dec 2026 14:43:46 GMT"
     },
     "New-TeraCopyPackage.ps1|TeraCopy": {
       "track": "",
@@ -2239,62 +2239,24 @@
       "product": "VCF PowerCLI",
       "packaged": "9.1.2.25952617"
     },
-    "New-VcRedist2015+Package.ps1|Visual C++ Redistributable": {
-      "httpStatus": 200,
-      "issue": null,
-      "vendor": "Microsoft",
-      "packagedSince": "2026-12-12T23:41:04Z",
-      "contentLength": 13953392,
-      "firstSeen": "2026-12-12T23:41:04Z",
-      "track": "",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
-      "latestSince": "2026-12-12T23:41:04Z",
-      "etag": "\"0x10BF8B899F7ECDE13007C6B8EADE25FE81C84332D9C122149462D213DF0E37C7\"",
-      "linkResult": "OK",
-      "lastModified": "Tue, 01 Dec 2026 05:07:37 GMT",
-      "latest": "14.44.35211.0",
-      "script": "New-VcRedist2015+Package.ps1",
-      "product": "Visual C++ Redistributable",
-      "packaged": "14.44.35211.0",
-      "issueVersion": null
-    },
-    "New-VcRedist2015+Package.ps1|Visual C++ Redistributable|14.44.35211.0": {
-      "track": "14.44.35211.0",
-      "latest": "14.44.35211.0",
-      "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
-      "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
-      "packaged": "14.44.35211.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
-      "downloadUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
-      "httpStatus": 200,
-      "product": "Visual C++ Redistributable",
-      "script": "New-VcRedist2015+Package.ps1",
-      "issue": null,
-      "contentLength": 13953392,
-      "etag": "\"0x82DB3E3321CD19FB6527392B1B722C41E4BBCC55F1159D0EB018E339DA9FAAE7\"",
-      "lastModified": "Fri, 11 Dec 2026 09:00:59 GMT"
-    },
-    "New-VcRedist2015+Package.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "latestSince": "2026-12-15T00:34:24Z",
-      "linkResult": "OK",
-      "issue": null,
+    "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
       "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "linkResult": "OK",
+      "firstSeen": "2026-12-16T13:02:02Z",
+      "contentLength": 18863152,
+      "issueVersion": null,
+      "latestSince": "2026-12-16T13:02:02Z",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "httpStatus": 200,
       "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
-      "firstSeen": "2026-12-15T00:34:24Z",
-      "script": "New-VcRedist2015+Package.ps1",
-      "contentLength": 18863152,
-      "vendor": "Microsoft",
       "track": "14.52.37025.0",
-      "issueVersion": null,
-      "packagedSince": "2026-12-15T00:34:24Z",
-      "httpStatus": 200,
+      "vendor": "Microsoft",
+      "packagedSince": "2026-12-16T13:02:02Z",
+      "issue": null,
+      "packaged": "14.52.37025.0",
       "product": "Visual C++ Redistributable",
-      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
-      "packaged": "14.52.37025.0"
+      "script": "New-VcRedistPackage.ps1"
     },
     "New-ViioDesktopAgent.ps1|Desktop Agent": {
       "track": "",
@@ -2314,24 +2276,24 @@
     },
     "New-VimPackage.ps1|Vim": {
       "track": "",
-      "latest": "9.2.1523",
+      "latest": "9.2.1531",
       "vendor": "Vim",
-      "latestSince": "2026-12-15T18:54:31Z",
+      "latestSince": "2026-12-16T13:02:02Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "9.2.1523",
-      "packaged": "9.2.1514",
-      "packagedSince": "2026-12-14T14:05:13Z",
+      "issueVersion": "9.2.1531",
+      "packaged": "9.2.1523",
+      "packagedSince": "2026-12-16T12:04:08Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1523/gvim_9.2.1523_x64.exe",
+      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1531/gvim_9.2.1531_x64.exe",
       "httpStatus": 200,
       "product": "Vim",
       "script": "New-VimPackage.ps1",
-      "issue": 37,
+      "issue": 46,
       "lastConfirmation": {
-        "issue": 14,
-        "version": "9.2.1514",
-        "reason": "completed",
-        "at": "2026-12-14T14:05:13Z"
+        "at": "2026-12-16T12:04:08Z",
+        "issue": 37,
+        "version": "9.2.1523",
+        "reason": "completed"
       }
     },
     "New-VlcPackage.ps1|VLC Media Player": {
@@ -2966,12 +2928,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-16T10:02:35Z",
-      "lastError": "The remote server returned an error: (502) Bad Gateway."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -3403,11 +3365,11 @@
       "lastResult": "OK",
       "brokenIssue": null
     },
-    "New-VcRedist2015+Package.ps1": {
-      "lastResult": "OK",
+    "New-VcRedistPackage.ps1": {
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 0,
+      "lastResult": "OK"
     },
     "New-ViioDesktopAgent.ps1": {
       "lastResult": "OK",
