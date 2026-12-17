@@ -249,15 +249,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-15T21:59:59Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.48.0",
-      "packaged": "1.47.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "1.48.0",
+      "packagedSince": "2026-12-17T08:30:34Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-windows-x64.exe",
       "httpStatus": 200,
       "product": "Azure Storage Explorer",
       "script": "New-AzureStorageExplorerPackage.ps1",
-      "issue": 38
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-17T08:30:34Z",
+        "issue": 38,
+        "version": "1.48.0"
+      }
     },
     "New-BeyondComparePackage.ps1|Beyond Compare": {
       "track": "",
@@ -338,15 +344,21 @@
       "vendor": "Google",
       "latestSince": "2026-12-15T21:59:59Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.8154.108",
-      "packaged": "159.0.8154.59",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "159.0.8154.108",
+      "packagedSince": "2026-12-17T08:09:13Z",
       "linkResult": "OK",
       "downloadUrl": "https://dl.google.com/dl/chrome/install/GoogleChromeStandaloneEnterprise.msi",
       "httpStatus": 200,
       "product": "Chrome",
       "script": "New-Chrome32bitPackage.ps1",
-      "issue": 39
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-17T08:09:13Z",
+        "issue": 39,
+        "version": "159.0.8154.108"
+      }
     },
     "New-ChromePackage.ps1|Chrome": {
       "track": "",
@@ -354,15 +366,21 @@
       "vendor": "Google",
       "latestSince": "2026-12-15T21:59:59Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.8154.108",
-      "packaged": "159.0.8154.59",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "159.0.8154.108",
+      "packagedSince": "2026-12-17T08:09:14Z",
       "linkResult": "OK",
       "downloadUrl": "https://dl.google.com/dl/chrome/install/GoogleChromeStandaloneEnterprise64.msi",
       "httpStatus": 200,
       "product": "Chrome",
       "script": "New-ChromePackage.ps1",
-      "issue": 40
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-17T08:09:14Z",
+        "issue": 40,
+        "version": "159.0.8154.108"
+      }
     },
     "New-CiscoWebexPackage.ps1|Webex Meetings": {
       "script": "New-CiscoWebexPackage.ps1",
@@ -738,15 +756,21 @@
       "vendor": "Mozilla",
       "latestSince": "2026-12-15T15:31:46Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "162.0.1",
-      "packaged": "162.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "162.0.1",
+      "packagedSince": "2026-12-17T08:30:33Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US",
       "httpStatus": 200,
       "product": "Firefox Quantum",
       "script": "New-FirefoxPackage.ps1",
-      "issue": 33
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "at": "2026-12-17T08:30:33Z",
+        "issue": 33,
+        "version": "162.0.1"
+      }
     },
     "New-FlameshotPackage.ps1|Flameshot": {
       "track": "",
@@ -1624,7 +1648,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797491813&P2=404&P3=2&P4=GaJupF8KRkdB21ptH0lM6%2fmo2tncmNwl8qj40TJXOAA3QOsKzhLvn7fMoAHI5zJnVtrWCcE7nGoVhduCWfbOeg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797502660&P2=404&P3=2&P4=lIHAxKnK2N7xCbriE2aSJW1fvEWRhDsXqaRv%2b31upQzl8AlsbM%2bYKe4rI200e293qHgF5sulw4ldZa9OBIFb4Q%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1756,19 +1780,19 @@
     },
     "New-RStudioPackage.ps1|RStudio Desktop": {
       "track": "",
-      "latest": "2026.11.1",
+      "latest": "2026.12.0",
       "vendor": "RStudio",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-17T10:02:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2026.12.0",
       "packaged": "2026.11.1",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download1.rstudio.org/electron/windows/RStudio-2026.11.1-204.exe",
+      "downloadUrl": "https://download1.rstudio.org/electron/windows/RStudio-2026.12.0-298.exe",
       "httpStatus": 200,
       "product": "RStudio Desktop",
       "script": "New-RStudioPackage.ps1",
-      "issue": null
+      "issue": 52
     },
     "New-ShareXPackage.ps1|ShareX": {
       "track": "",
@@ -1990,20 +2014,20 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
     },
     "New-TeamsPackage.ps1|Teams": {
       "track": "",
-      "latest": "26304.1215.5447.8183",
+      "latest": "26334.1703.5459.7547",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-17T10:02:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26334.1703.5459.7547",
       "packaged": "26304.1215.5447.8183",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
@@ -2011,15 +2035,15 @@
       "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsPackage.ps1",
-      "issue": null
+      "issue": 53
     },
     "New-TeamsPackageForServer.ps1|Teams": {
       "track": "",
-      "latest": "26304.1215.5447.8183",
+      "latest": "26334.1703.5459.7547",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-17T10:02:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26334.1703.5459.7547",
       "packaged": "26304.1215.5447.8183",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
@@ -2027,7 +2051,7 @@
       "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsPackageForServer.ps1",
-      "issue": null
+      "issue": 54
     },
     "New-TeamViewerPackage.ps1|TeamViewer": {
       "track": "",
@@ -2259,15 +2283,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -2639,12 +2663,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-17T10:02:36Z",
+      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2799,12 +2823,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-17T10:02:36Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -2979,12 +3003,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-17T10:02:36Z",
+      "lastError": "Unable to connect to the remote server"
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
@@ -3293,12 +3317,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-17T07:01:47Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
