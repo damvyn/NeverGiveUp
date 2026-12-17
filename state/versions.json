@@ -1535,22 +1535,22 @@
     },
     "New-PowerAutomateDesktopPackage.ps1|Power Automate Desktop": {
       "track": "",
-      "latest": "2.74.00215.26322",
+      "latest": "2.75.00152.26342",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-17T13:02:05Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.75.00152.26342",
       "packaged": "2.74.00215.26322",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.microsoft.com/download/75e1d0c4-ee7a-4a64-9d48-877ac54848a0/Setup.Microsoft.PowerAutomate.exe",
+      "downloadUrl": "https://download.microsoft.com/download/dad2d4d9-28fe-4ea7-940e-ebc3f11331e2/Setup.Microsoft.PowerAutomate.exe",
       "httpStatus": 200,
       "product": "Power Automate Desktop",
       "script": "New-PowerAutomateDesktopPackage.ps1",
-      "issue": null,
-      "contentLength": 501117008,
-      "etag": "\"0x543F2B1ED70E017F76A8F8C17A5D59DE820D0C1C8C55869B879B8F0479CBE8A6\"",
-      "lastModified": "Wed, 25 Nov 2026 11:12:56 GMT"
+      "issue": 55,
+      "contentLength": 532872064,
+      "etag": "\"0x25DCFC895D39DF804EEC438E194BA486B9BF081FD8EF3C2C0456DD0AC288CEC4\"",
+      "lastModified": "Thu, 17 Dec 2026 12:47:52 GMT"
     },
     "New-PowerBIPackage.ps1|PowerBI Desktop": {
       "track": "",
@@ -1648,7 +1648,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797502660&P2=404&P3=2&P4=lIHAxKnK2N7xCbriE2aSJW1fvEWRhDsXqaRv%2b31upQzl8AlsbM%2bYKe4rI200e293qHgF5sulw4ldZa9OBIFb4Q%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797513423&P2=404&P3=2&P4=b2h4q%2bnpNDuTmDDBvRZ%2b0Ea3rdvqq9kM1deh6c98FmZbWgbE9Z0CALILjhwYYEwPL9lUlK%2bf5dpY%2bjZcMZT2RA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1780,19 +1780,19 @@
     },
     "New-RStudioPackage.ps1|RStudio Desktop": {
       "track": "",
-      "latest": "2026.12.0",
+      "latest": "2026.11.1",
       "vendor": "RStudio",
-      "latestSince": "2026-12-17T10:02:36Z",
+      "latestSince": "2026-12-17T13:02:05Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2026.12.0",
+      "issueVersion": null,
       "packaged": "2026.11.1",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download1.rstudio.org/electron/windows/RStudio-2026.12.0-298.exe",
+      "downloadUrl": "https://download1.rstudio.org/electron/windows/RStudio-2026.11.1-204.exe",
       "httpStatus": 200,
       "product": "RStudio Desktop",
       "script": "New-RStudioPackage.ps1",
-      "issue": 52
+      "issue": null
     },
     "New-ShareXPackage.ps1|ShareX": {
       "track": "",
@@ -2043,15 +2043,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-17T10:02:36Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26334.1703.5459.7547",
-      "packaged": "26304.1215.5447.8183",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26334.1703.5459.7547",
+      "packagedSince": "2026-12-17T10:04:47Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-teamsprovision/lkg/teamsbootstrapper.exe",
       "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsPackageForServer.ps1",
-      "issue": 54
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "version": "26334.1703.5459.7547",
+        "issue": 54,
+        "at": "2026-12-17T10:04:47Z"
+      }
     },
     "New-TeamViewerPackage.ps1|TeamViewer": {
       "track": "",
@@ -2663,12 +2669,12 @@
       "failCount": 0
     },
     "New-AgisoftViewerPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-17T10:02:36Z",
-      "lastError": "The underlying connection was closed: An unexpected error occurred on a send."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AnacondaPackage.ps1": {
       "lastResult": "OK",
@@ -2823,12 +2829,12 @@
       "failCount": 0
     },
     "New-DeLighterPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-17T10:02:36Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-DockerDesktopPackage.ps1": {
       "lastResult": "OK",
@@ -3003,12 +3009,12 @@
       "failCount": 0
     },
     "New-MetaShapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-17T10:02:36Z",
-      "lastError": "Unable to connect to the remote server"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-MicrosoftEdgePackage.ps1": {
       "lastResult": "OK",
