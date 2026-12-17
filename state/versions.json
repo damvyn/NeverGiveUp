@@ -413,9 +413,9 @@
       "issueVersion": "27.1.0.183",
       "packaged": "26.10.0.31",
       "packagedSince": "2026-12-15T09:57:59Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_27.1.0.183.exe",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Citrix Workspace App",
       "script": "New-CitrixWorkspacePackage.ps1",
       "issue": 48,
@@ -1258,19 +1258,19 @@
     },
     "New-NodeJs64bitPackage.ps1|Node.js": {
       "track": "",
-      "latest": "26.15.0",
+      "latest": "26.15.1",
       "vendor": "OpenJS Foundation",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-17T16:02:25Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "26.15.1",
       "packaged": "26.15.0",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+      "downloadUrl": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
       "httpStatus": 200,
       "product": "Node.js",
       "script": "New-NodeJs64bitPackage.ps1",
-      "issue": null
+      "issue": 56
     },
     "New-Notepad++Package.ps1|Notepad++": {
       "track": "",
@@ -1554,11 +1554,11 @@
     },
     "New-PowerBIPackage.ps1|PowerBI Desktop": {
       "track": "",
-      "latest": "2.161.732.0",
+      "latest": "2.161.851.0",
       "vendor": "Microsoft",
-      "latestSince": "2026-12-15T00:34:24Z",
+      "latestSince": "2026-12-17T16:02:25Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.161.851.0",
       "packaged": "2.161.732.0",
       "packagedSince": "2026-12-15T07:41:45Z",
       "linkResult": "OK",
@@ -1566,10 +1566,10 @@
       "httpStatus": 200,
       "product": "PowerBI Desktop",
       "script": "New-PowerBIPackage.ps1",
-      "issue": null,
-      "contentLength": 653453112,
-      "etag": "\"0xBC5DEEB8A9BF4ED48E651FECB4934FA01158C2B02BC393D6DA288DA35B0A6B10\"",
-      "lastModified": "Mon, 14 Dec 2026 23:15:27 GMT",
+      "issue": 57,
+      "contentLength": 653422296,
+      "etag": "\"0xAA510D260D377D3525D0763A1367F79D3820780F989C560EDBCD73FA097410F0\"",
+      "lastModified": "Thu, 17 Dec 2026 15:45:02 GMT",
       "lastConfirmation": {
         "version": "2.161.732.0",
         "reason": "completed",
@@ -1648,7 +1648,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797513423&P2=404&P3=2&P4=b2h4q%2bnpNDuTmDDBvRZ%2b0Ea3rdvqq9kM1deh6c98FmZbWgbE9Z0CALILjhwYYEwPL9lUlK%2bf5dpY%2bjZcMZT2RA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797524227&P2=404&P3=2&P4=lb3CLcosgstpzuIKECvIQzozWGv4RxOSvayFdS%2bTn6YE2qmXbGsH1fXc8litB1egRMDCZxxbIos00wJREAxIrA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2289,15 +2289,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 18863152,
+      "contentLength": 6917368,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -2603,9 +2603,9 @@
       "issueVersion": "5.0.1",
       "packaged": "5.0.0",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://2.na.dl.wireshark.org/win64/Wireshark-5.0.1-x64.exe",
-      "httpStatus": 200,
+      "httpStatus": null,
       "product": "Wireshark",
       "script": "New-WiresharkPackage.ps1",
       "issue": 51
@@ -2769,10 +2769,12 @@
       "failCount": 0
     },
     "New-CitrixWorkspacePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-17T16:02:25Z",
+      "lastError": "Citrix Workspace App 27.1.0.183: HTTP 404"
     },
     "New-ClaudeCodePakage.ps1": {
       "lastResult": "OK",
@@ -3505,10 +3507,12 @@
       "failCount": 0
     },
     "New-WiresharkPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-17T16:02:25Z",
+      "lastError": "Wireshark 5.0.1: Link check failed: An existing connection was forcibly closed by the remote host"
     },
     "New-ZoomVDIPortalPackage.ps1": {
       "lastResult": "OK",
