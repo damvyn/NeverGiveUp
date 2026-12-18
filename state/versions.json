@@ -1019,19 +1019,19 @@
     },
     "New-ImageGlassPackage.ps1|ImageGlass": {
       "track": "",
-      "latest": "10.0.6.906",
+      "latest": "10.1.0.1221",
       "vendor": "ImageGlass",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-18T16:02:09Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "10.1.0.1221",
       "packaged": "10.0.6.906",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msi",
+      "downloadUrl": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msi",
       "httpStatus": 200,
       "product": "ImageGlass",
       "script": "New-ImageGlassPackage.ps1",
-      "issue": null
+      "issue": 70
     },
     "New-InkscapePackage.ps1|Inkscape": {
       "track": "",
@@ -1660,7 +1660,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797599825&P2=404&P3=2&P4=KKUcYw0C7tdTwOOl6Eh1YPLTeE658KZcV9Um1IR8lKKaEAp7FyqiqSgRmpeBmspSWcjb%2boauChdcTwwNhvt3GQ%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797610632&P2=404&P3=2&P4=YkI6UlNDCF6G6igXHluAqUJ2AcLRUEyD6dsEUuLD6XQwxNptYgmq8FFrNzw5FzHjsLGQl1jpzi2apseBtGhW3g%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2313,15 +2313,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -3003,12 +3003,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-18T16:02:09Z",
+      "lastError": "The remote server returned an error: (403) Forbidden."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
