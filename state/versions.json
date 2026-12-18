@@ -558,15 +558,21 @@
       "vendor": "Cyber Duck",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "9.7.0.46636",
-      "packaged": "9.6.0.46406",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "9.7.0.46636",
+      "packagedSince": "2026-12-18T09:41:15Z",
       "linkResult": "OK",
       "downloadUrl": "https://update.cyberduck.io/windows/Cyberduck-Installer-9.7.0.46636.exe",
       "httpStatus": 200,
       "product": "Cyberduck",
       "script": "New-CyberduckPackage.ps1",
-      "issue": 63
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "issue": 63,
+        "version": "9.7.0.46636",
+        "at": "2026-12-18T09:41:15Z"
+      }
     },
     "New-DAXStudioPackage.ps1|DAX Studio": {
       "track": "",
@@ -670,20 +676,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.70",
-      "packaged": "159.0.4402.55",
-      "packagedSince": "2026-12-11T08:21:51Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.70",
+      "packagedSince": "2026-12-18T09:35:42Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/371669d6-917e-424e-9c94-899982e7db7a/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
       "httpStatus": 200,
       "product": "Edge WebView2 Runtime",
       "script": "New-EdgeWebView2RuntimePackage.ps1",
-      "issue": 64,
+      "issue": null,
       "lastConfirmation": {
-        "issue": 13,
-        "version": "159.0.4402.55",
-        "at": "2026-12-11T08:21:51Z",
-        "reason": "completed"
+        "reason": "completed",
+        "issue": 64,
+        "version": "159.0.4402.70",
+        "at": "2026-12-18T09:35:42Z"
       }
     },
     "New-EndNotePackage.ps1|EndNote": {
@@ -1138,20 +1144,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.70",
-      "packaged": "159.0.4402.55",
-      "packagedSince": "2026-12-11T08:21:51Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.70",
+      "packagedSince": "2026-12-18T09:35:43Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ad1ef938-99b0-463b-be82-2374c2cccc55/MicrosoftEdgeEnterpriseX64.msi",
       "httpStatus": 200,
       "product": "Edge (Chromium)",
       "script": "New-MicrosoftEdgePackage.ps1",
-      "issue": 65,
+      "issue": null,
       "lastConfirmation": {
-        "issue": 11,
-        "version": "159.0.4402.55",
-        "at": "2026-12-11T08:21:51Z",
-        "reason": "completed"
+        "reason": "completed",
+        "issue": 65,
+        "version": "159.0.4402.70",
+        "at": "2026-12-18T09:35:43Z"
       }
     },
     "New-MinicondaPackage.ps1|MiniConda": {
@@ -1179,15 +1185,21 @@
       "vendor": "Cyber Duck",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "5.5.0.30172",
-      "packaged": "5.4.0.30093",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "5.5.0.30172",
+      "packagedSince": "2026-12-18T09:35:44Z",
       "linkResult": "OK",
       "downloadUrl": "https://dist.mountainduck.io/Mountain%20Duck-5.5.0.30172.msixbundle",
       "httpStatus": 200,
       "product": "Mountain Duck",
       "script": "New-MountainduckPackage.ps1",
-      "issue": 66
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "issue": 66,
+        "version": "5.5.0.30172",
+        "at": "2026-12-18T09:35:44Z"
+      }
     },
     "New-MySQLConnectorODBCPackage.ps1|MySQL Connector ODBC": {
       "track": "",
@@ -1648,7 +1660,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797578223&P2=404&P3=2&P4=SFvJeeRK2g2zbKSIBtlCqxLZK%2faNpo35sDh2NY6UgsBGLX%2fmq%2fNEji1r%2fMx%2bthxSBVaA0FnzTv%2fUQpwNJ403Dg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797589023&P2=404&P3=2&P4=jZR8Rm4qEtmBwllNsNDoIGPdtBf7i9E%2b8A9zdaU2HKUXkHuBvXPriqUInE3zLjEWjO4zadzMK4zf%2fZaCYiAcvA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1682,15 +1694,21 @@
       "vendor": "JetBrains",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2026.3.2",
-      "packaged": "2026.3.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2026.3.2",
+      "packagedSince": "2026-12-18T09:35:44Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.jetbrains.com/python/pycharm-2026.3.2.exe",
       "httpStatus": 200,
       "product": "PyCharm",
       "script": "New-PyCharmPackage.ps1",
-      "issue": 67
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "issue": 67,
+        "version": "2026.3.2",
+        "at": "2026-12-18T09:35:44Z"
+      }
     },
     "New-PythonPackage.ps1|Python": {
       "track": "",
@@ -1784,15 +1802,21 @@
       "vendor": "RStudio",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2026.12.0",
-      "packaged": "2026.11.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2026.12.0",
+      "packagedSince": "2026-12-18T09:35:45Z",
       "linkResult": "OK",
       "downloadUrl": "https://download1.rstudio.org/electron/windows/RStudio-2026.12.0-298.exe",
       "httpStatus": 200,
       "product": "RStudio Desktop",
       "script": "New-RStudioPackage.ps1",
-      "issue": 68
+      "issue": null,
+      "lastConfirmation": {
+        "reason": "completed",
+        "issue": 68,
+        "version": "2026.12.0",
+        "at": "2026-12-18T09:35:45Z"
+      }
     },
     "New-ShareXPackage.ps1|ShareX": {
       "track": "",
@@ -2289,15 +2313,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
