@@ -764,11 +764,11 @@
     },
     "New-FirefoxPackage.ps1|Firefox Quantum": {
       "track": "",
-      "latest": "162.0.1",
+      "latest": "162.0.2",
       "vendor": "Mozilla",
-      "latestSince": "2026-12-15T15:31:46Z",
+      "latestSince": "2026-12-21T16:01:40Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "162.0.2",
       "packaged": "162.0.1",
       "packagedSince": "2026-12-17T08:30:33Z",
       "linkResult": "OK",
@@ -776,7 +776,7 @@
       "httpStatus": 200,
       "product": "Firefox Quantum",
       "script": "New-FirefoxPackage.ps1",
-      "issue": null,
+      "issue": 85,
       "lastConfirmation": {
         "reason": "completed",
         "at": "2026-12-17T08:30:33Z",
@@ -1672,7 +1672,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797859021&P2=404&P3=2&P4=ja3H7DezrkKK7cfv%2fM8Mok7yFSwUsFW2Hqh4OFwXLlarQkjxgXrD1vGTIiVl4mZyvHY8i5F%2flgG9RTBW9lAYmQ%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797869811&P2=404&P3=2&P4=H0Xzzno9x8rclKXXLFLo5ONWcUl8TJ4q6Hm4A9mxjJ28G8TwpOFCoZdivyp0OL%2fMIz2zwerTcjs6eQeCywApfw%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2746,12 +2746,12 @@
       "failCount": 0
     },
     "New-AutoHotkeyPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-21T13:01:58Z",
-      "lastError": "Source request failed with the error The remote server returned an error: (403) Forbidden."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-AwsCliPackage.ps1": {
       "lastResult": "OK",
