@@ -7,20 +7,20 @@
       "vendor": "3Dconnexion",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "10.9.17.19",
-      "packaged": "10.9.16.13",
-      "packagedSince": "2026-12-15T07:45:09Z",
+      "issueVersion": null,
+      "packaged": "10.9.17.19",
+      "packagedSince": "2026-12-21T10:51:21Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.3dconnexion.com/drivers/win/10-9-17_12AA15F0/3DxWare64_v10-9-17_b19.exe",
       "httpStatus": 200,
       "product": "3DxWare",
       "script": "New-3DxWarePackage.ps1",
-      "issue": 71,
+      "issue": null,
       "lastConfirmation": {
-        "version": "10.9.16.13",
+        "issue": 71,
         "reason": "completed",
-        "issue": 25,
-        "at": "2026-12-15T07:45:09Z"
+        "version": "10.9.17.19",
+        "at": "2026-12-21T10:51:21Z"
       }
     },
     "New-7ZipPackage.ps1|7-Zip": {
@@ -238,7 +238,7 @@
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.msi",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "product": "Azure CLI",
       "script": "New-AzureCLIPackage.ps1",
       "issue": null
@@ -410,20 +410,20 @@
       "vendor": "Citrix",
       "latestSince": "2026-12-17T04:02:15Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "27.1.0.183",
-      "packaged": "26.10.0.31",
-      "packagedSince": "2026-12-15T09:57:59Z",
+      "issueVersion": null,
+      "packaged": "27.1.0.183",
+      "packagedSince": "2026-12-21T10:45:12Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_27.1.0.183.exe",
       "httpStatus": 200,
       "product": "Citrix Workspace App",
       "script": "New-CitrixWorkspacePackage.ps1",
-      "issue": 48,
+      "issue": null,
       "lastConfirmation": {
-        "version": "26.10.0.31",
+        "issue": 48,
         "reason": "completed",
-        "issue": 26,
-        "at": "2026-12-15T09:57:59Z"
+        "version": "27.1.0.183",
+        "at": "2026-12-21T10:45:12Z"
       }
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
@@ -498,20 +498,20 @@
       "vendor": "GitHub",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.0.129",
-      "packaged": "1.0.125",
-      "packagedSince": "2026-12-14T07:33:40Z",
+      "issueVersion": null,
+      "packaged": "1.0.129",
+      "packagedSince": "2026-12-21T10:45:11Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/github/copilot-cli/releases/download/v1.0.129/copilot-win32-x64.zip",
       "httpStatus": 200,
       "product": "Copilot CLI",
       "script": "New-CopilotCliPackage.ps1",
-      "issue": 23,
+      "issue": null,
       "lastConfirmation": {
-        "at": "2026-12-14T07:33:40Z",
-        "version": "1.0.125",
-        "issue": 17,
-        "reason": "completed"
+        "issue": 23,
+        "reason": "completed",
+        "version": "1.0.129",
+        "at": "2026-12-21T10:45:11Z"
       }
     },
     "New-CSBrowserPackage.ps1|CS Browser": {
@@ -596,15 +596,21 @@
       "vendor": "Dbeaver corp",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26.3.1",
-      "packaged": "26.3.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26.3.1",
+      "packagedSince": "2026-12-21T10:51:22Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
       "httpStatus": 200,
       "product": "DBeaver Community",
       "script": "New-DBeaverPackage.ps1",
-      "issue": 73
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 73,
+        "reason": "completed",
+        "version": "26.3.1",
+        "at": "2026-12-21T10:51:22Z"
+      }
     },
     "New-DeLighterPackage.ps1|Delighter": {
       "track": "",
@@ -676,20 +682,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.72",
-      "packaged": "159.0.4402.70",
-      "packagedSince": "2026-12-18T09:35:42Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.72",
+      "packagedSince": "2026-12-21T10:51:23Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d12b912b-206f-4527-a4ae-0133f69b69e6/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
       "httpStatus": 200,
       "product": "Edge WebView2 Runtime",
       "script": "New-EdgeWebView2RuntimePackage.ps1",
-      "issue": 75,
+      "issue": null,
       "lastConfirmation": {
+        "issue": 75,
         "reason": "completed",
-        "issue": 64,
-        "version": "159.0.4402.70",
-        "at": "2026-12-18T09:35:42Z"
+        "version": "159.0.4402.72",
+        "at": "2026-12-21T10:51:23Z"
       }
     },
     "New-EndNotePackage.ps1|EndNote": {
@@ -1274,15 +1280,21 @@
       "vendor": "OpenJS Foundation",
       "latestSince": "2026-12-17T16:02:25Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26.15.1",
-      "packaged": "26.15.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "26.15.1",
+      "packagedSince": "2026-12-21T10:51:20Z",
       "linkResult": "OK",
       "downloadUrl": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
       "httpStatus": 200,
       "product": "Node.js",
       "script": "New-NodeJs64bitPackage.ps1",
-      "issue": 56
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 56,
+        "reason": "completed",
+        "version": "26.15.1",
+        "at": "2026-12-21T10:51:20Z"
+      }
     },
     "New-Notepad++Package.ps1|Notepad++": {
       "track": "",
@@ -1660,7 +1672,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797848239&P2=404&P3=2&P4=a%2fVSHkZndD9uJaND8jOw3LugpghjW5IgyygjlTV5NEIuODnQpJztL5zgpw9w2chtUr8fqBAgiIlrh54AzH%2b7Dg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797859021&P2=404&P3=2&P4=ja3H7DezrkKK7cfv%2fM8Mok7yFSwUsFW2Hqh4OFwXLlarQkjxgXrD1vGTIiVl4mZyvHY8i5F%2flgG9RTBW9lAYmQ%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1983,18 +1995,15 @@
       "linkResult": "OK",
       "issue": null,
       "downloadUrl": "https://www.stratadata.co.uk/StrataBugs/v3.0/install/StrataBugs3-0_x64.msi",
-      "etag": "\"9735000-6623102134200\"",
       "latest": "3.0.113",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-StrataBugsPackage.ps1",
-      "contentLength": 158552064,
       "vendor": "StrataData",
       "track": "",
       "issueVersion": null,
       "packagedSince": "2026-12-15T00:34:24Z",
       "httpStatus": 200,
       "product": "StrataBugs",
-      "lastModified": "Wed, 09 Dec 2026 10:34:48 GMT",
       "packaged": "3.0.113"
     },
     "New-StrawberryPerlPackage.ps1|Strawberry Perl": {
@@ -2089,18 +2098,24 @@
       "vendor": "TeamViewer",
       "latestSince": "2026-12-15T15:31:46Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "15.85.3",
-      "packaged": "15.84.8",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "15.85.3",
+      "packagedSince": "2026-12-21T10:45:12Z",
       "linkResult": "OK",
       "downloadUrl": "https://dl.teamviewer.com/download/TeamViewer_Setup.exe",
       "httpStatus": 200,
       "product": "TeamViewer",
       "script": "New-TeamViewerPackage.ps1",
-      "issue": 34,
+      "issue": null,
       "contentLength": 78697064,
       "etag": "\"0x8DF5AB9D2ED00FA\"",
-      "lastModified": "Tue, 15 Dec 2026 14:43:46 GMT"
+      "lastModified": "Tue, 15 Dec 2026 14:43:46 GMT",
+      "lastConfirmation": {
+        "issue": 34,
+        "reason": "completed",
+        "version": "15.85.3",
+        "at": "2026-12-21T10:45:12Z"
+      }
     },
     "New-TeraCopyPackage.ps1|TeraCopy": {
       "track": "",
@@ -2313,15 +2328,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -2423,20 +2438,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.151.1",
-      "packaged": "1.151.0",
-      "packagedSince": "2026-12-15T18:55:28Z",
+      "issueVersion": null,
+      "packaged": "1.151.1",
+      "packagedSince": "2026-12-21T10:51:23Z",
       "linkResult": "OK",
       "downloadUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCodeSetup-x64-1.151.1.exe",
       "httpStatus": 200,
       "product": "Visual Studio Code",
       "script": "New-VSCodePackage.ps1",
-      "issue": 81,
+      "issue": null,
       "lastConfirmation": {
-        "version": "1.151.0",
-        "issue": 32,
-        "at": "2026-12-15T18:55:28Z",
-        "reason": "completed"
+        "issue": 81,
+        "reason": "completed",
+        "version": "1.151.1",
+        "at": "2026-12-21T10:51:23Z"
       }
     },
     "New-VTEverythingPackage.ps1|Everything": {
@@ -2557,15 +2572,21 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.25.3521.0",
-      "packaged": "1.25.3131.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "1.25.3521.0",
+      "packagedSince": "2026-12-21T10:51:24Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle_Windows10_PreinstallKit.zip",
       "httpStatus": 200,
       "product": "Windows Terminal",
       "script": "New-WindowsTerminal.ps1",
-      "issue": 82
+      "issue": null,
+      "lastConfirmation": {
+        "issue": 82,
+        "reason": "completed",
+        "version": "1.25.3521.0",
+        "at": "2026-12-21T10:51:24Z"
+      }
     },
     "New-WingetPackage.ps1|Windows Package Manager (Winget)": {
       "track": "",
@@ -2725,10 +2746,12 @@
       "failCount": 0
     },
     "New-AutoHotkeyPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-21T13:01:58Z",
+      "lastError": "Source request failed with the error The remote server returned an error: (403) Forbidden."
     },
     "New-AwsCliPackage.ps1": {
       "lastResult": "OK",
