@@ -413,9 +413,9 @@
       "issueVersion": "27.1.0.183",
       "packaged": "26.10.0.31",
       "packagedSince": "2026-12-15T09:57:59Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_27.1.0.183.exe",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Citrix Workspace App",
       "script": "New-CitrixWorkspacePackage.ps1",
       "issue": 48,
@@ -1660,7 +1660,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797826620&P2=404&P3=2&P4=bQp4AFh4m%2bJYPvDyxtLFoPz9lsFnzRc5iDPO%2fK43w1lred7yAeDFBs%2byZNAgyhbpQICMv%2bTr6c%2f%2bYMrw4Ik62Q%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1797837434&P2=404&P3=2&P4=H8G6Yvm3Co51xBhnuWEcps5qbI2wQ1ACoa7PhkntMWLf4l6GnypMrdxh3BV9c47lrDurdZy75Qh3f78I4SdS3A%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2313,15 +2313,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 6917368,
+      "contentLength": 18863152,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
+      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
+      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -2793,12 +2793,12 @@
       "failCount": 0
     },
     "New-CitrixWorkspacePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
-      "brokenIssue": 69,
-      "failCount": 2,
-      "failingSince": "2026-12-17T16:02:25Z",
-      "lastError": "Citrix Workspace App 27.1.0.183: HTTP 404"
+      "brokenIssue": null,
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-ClaudeCodePakage.ps1": {
       "lastResult": "OK",
@@ -3003,12 +3003,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
-      "brokenIssue": 83,
-      "failCount": 2,
-      "failingSince": "2026-12-18T16:02:09Z",
-      "lastError": "The remote server returned an error: (429) Too Many Requests."
+      "brokenIssue": null,
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
