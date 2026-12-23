@@ -213,16 +213,16 @@
     },
     "New-AwsCliPackage.ps1|AWS CLI": {
       "track": "",
-      "latest": "2.44.7",
+      "latest": "2.45.0-credsd-preview",
       "vendor": "Amazon",
-      "latestSince": "2026-12-23T04:02:08Z",
+      "latestSince": "2026-12-23T16:01:44Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.44.7",
+      "issueVersion": "2.45.0-credsd-preview",
       "packaged": "2.43.6",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
-      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.msi",
-      "httpStatus": 200,
+      "linkResult": "Fail",
+      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.45.0-credsd-preview.msi",
+      "httpStatus": 404,
       "product": "AWS CLI",
       "script": "New-AwsCliPackage.ps1",
       "issue": 7
@@ -1318,6 +1318,38 @@
       "script": "New-Notepad++Package.ps1",
       "issue": null
     },
+    "New-OctopusServerPackage.ps1|Server": {
+      "downloadUrl": "https://download.octopusdeploy.com/octopus/Octopus.2027.0.13618-x64.msi",
+      "track": "",
+      "issue": null,
+      "packaged": "2027.0.13618",
+      "httpStatus": 200,
+      "latestSince": "2026-12-23T16:01:44Z",
+      "vendor": "Octopus Deploy",
+      "script": "New-OctopusServerPackage.ps1",
+      "product": "Server",
+      "latest": "2027.0.13618",
+      "packagedSince": "2026-12-23T16:01:44Z",
+      "linkResult": "OK",
+      "issueVersion": null,
+      "firstSeen": "2026-12-23T16:01:44Z"
+    },
+    "New-OctopusTentaclePackage.ps1|Tentacle": {
+      "downloadUrl": "https://download.octopusdeploy.com/octopus/Octopus.Tentacle.16.0.5213-x64.msi",
+      "track": "",
+      "issue": null,
+      "packaged": "16.0.5213",
+      "httpStatus": 200,
+      "latestSince": "2026-12-23T16:01:44Z",
+      "vendor": "Octopus Deploy",
+      "script": "New-OctopusTentaclePackage.ps1",
+      "product": "Tentacle",
+      "latest": "16.0.5213",
+      "packagedSince": "2026-12-23T16:01:44Z",
+      "linkResult": "OK",
+      "issueVersion": null,
+      "firstSeen": "2026-12-23T16:01:44Z"
+    },
     "New-OfficeConnectPackage.ps1|OfficeConnect": {
       "track": "",
       "latest": "2026.209.1020.5640",
@@ -1678,7 +1710,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798031824&P2=404&P3=2&P4=FQyL7h4TQFnZlHIuWHH3IzdhDM4SjLN13nvyO7Wfh%2faxmUjQoX3Bxs0eIIdKx3KK%2bNiKRBqn9MoU113V8AcSTw%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798042617&P2=404&P3=2&P4=O%2fEcozc%2fO5x6mVloTlGC3E5jvDKDwUUb8SRs0CdSVzz4qhxxj939dO9acM83e%2fYEwqHjol%2fOSCQhK3pS8CRgfA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2685,6 +2717,22 @@
       "contentLength": 206764032,
       "etag": "\"1c941a4235aec86c4f406f2849609e87-25\"",
       "lastModified": "Mon, 30 Nov 2026 04:11:45 GMT"
+    },
+    "New-ZoteroPackage.ps1|Zotero": {
+      "downloadUrl": "https://download.zotero.org/client/release/11.0/Zotero-11.0_x64_setup.exe",
+      "track": "",
+      "issue": null,
+      "packaged": "11.0",
+      "httpStatus": 200,
+      "latestSince": "2026-12-23T16:01:44Z",
+      "vendor": "Scholarship",
+      "script": "New-ZoteroPackage.ps1",
+      "product": "Zotero",
+      "latest": "11.0",
+      "packagedSince": "2026-12-23T16:01:44Z",
+      "linkResult": "OK",
+      "issueVersion": null,
+      "firstSeen": "2026-12-23T16:01:44Z"
     }
   },
   "schema": 1,
@@ -2766,10 +2814,12 @@
       "lastError": null
     },
     "New-AwsCliPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-23T16:01:44Z",
+      "lastError": "AWS CLI 2.45.0-credsd-preview: Unexpected version '2.45.0-credsd-preview'; HTTP 404"
     },
     "New-AzureCLIPackage.ps1": {
       "lastResult": "OK",
@@ -3132,6 +3182,18 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-OctopusServerPackage.ps1": {
+      "brokenIssue": null,
+      "lastResult": "OK",
+      "failCount": 0,
+      "muted": false
+    },
+    "New-OctopusTentaclePackage.ps1": {
+      "brokenIssue": null,
+      "lastResult": "OK",
+      "failCount": 0,
+      "muted": false
     },
     "New-OfficeConnectPackage.ps1": {
       "lastResult": "OK",
@@ -3578,6 +3640,12 @@
       "muted": false,
       "brokenIssue": null,
       "failCount": 0
+    },
+    "New-ZoteroPackage.ps1": {
+      "brokenIssue": null,
+      "lastResult": "OK",
+      "failCount": 0,
+      "muted": false
     }
   }
 }
