@@ -157,15 +157,21 @@
       "vendor": "Arelle.org",
       "latestSince": "2026-12-18T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.49.0",
-      "packaged": "2.48.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "2.49.0",
+      "packagedSince": "2026-12-23T17:06:06Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/Arelle/Arelle/releases/download/2.49.0/arelle-win-2.49.0.exe",
       "httpStatus": 200,
       "product": "Arelle",
       "script": "New-ArellePackage.ps1",
-      "issue": 58
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-23T17:06:06Z",
+        "reason": "completed",
+        "version": "2.49.0",
+        "issue": 58
+      }
     },
     "New-AstralUVPackage.ps1|uv": {
       "track": "",
@@ -287,20 +293,20 @@
       "vendor": "Bluebeam",
       "latestSince": "2026-12-22T04:01:52Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "21.12.1",
-      "packaged": "21.11.0",
-      "packagedSince": "2026-12-14T07:33:09Z",
+      "issueVersion": null,
+      "packaged": "21.12.1",
+      "packagedSince": "2026-12-23T17:00:08Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.bluebeam.com/software/downloads/21.12.1/MSIBluebeamRevu21.12.1x64.zip",
       "httpStatus": 200,
       "product": "Revu",
       "script": "New-BluebeamRevuPackage.ps1",
-      "issue": 86,
+      "issue": null,
       "lastConfirmation": {
-        "at": "2026-12-14T07:33:09Z",
-        "version": "21.11.0",
-        "issue": 16,
-        "reason": "completed"
+        "at": "2026-12-23T17:00:08Z",
+        "reason": "completed",
+        "version": "21.12.1",
+        "issue": 86
       }
     },
     "New-BoxToolsPackage.ps1|Box Tools": {
@@ -428,15 +434,15 @@
     },
     "New-ClaudeCodePakage.ps1|Claude Code": {
       "track": "",
-      "latest": "2.1.357",
+      "latest": "2.1.358",
       "vendor": "Anthropic, PBC",
-      "latestSince": "2026-12-23T04:02:08Z",
+      "latestSince": "2026-12-24T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.1.357",
+      "issueVersion": "2.1.358",
       "packaged": "2.1.348",
       "packagedSince": "2026-12-16T12:03:25Z",
       "linkResult": "OK",
-      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.357/win32-x64/claude.exe",
+      "downloadUrl": "https://downloads.claude.ai/claude-code-releases/2.1.358/win32-x64/claude.exe",
       "httpStatus": 200,
       "product": "Claude Code",
       "script": "New-ClaudeCodePakage.ps1",
@@ -682,20 +688,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-22T04:01:52Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.78",
-      "packaged": "159.0.4402.72",
-      "packagedSince": "2026-12-21T10:51:23Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.78",
+      "packagedSince": "2026-12-23T17:00:09Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/dce095bb-66f3-4fd6-b0f0-fe4592ee7bc4/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
       "httpStatus": 200,
       "product": "Edge WebView2 Runtime",
       "script": "New-EdgeWebView2RuntimePackage.ps1",
-      "issue": 87,
+      "issue": null,
       "lastConfirmation": {
-        "issue": 75,
+        "at": "2026-12-23T17:00:09Z",
         "reason": "completed",
-        "version": "159.0.4402.72",
-        "at": "2026-12-21T10:51:23Z"
+        "version": "159.0.4402.78",
+        "issue": 87
       }
     },
     "New-EndNotePackage.ps1|EndNote": {
@@ -768,20 +774,20 @@
       "vendor": "Mozilla",
       "latestSince": "2026-12-21T16:01:40Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "162.0.2",
-      "packaged": "162.0.1",
-      "packagedSince": "2026-12-17T08:30:33Z",
+      "issueVersion": null,
+      "packaged": "162.0.2",
+      "packagedSince": "2026-12-23T17:00:08Z",
       "linkResult": "OK",
       "downloadUrl": "https://download.mozilla.org/?product=firefox-latest&os=win64&lang=en-US",
       "httpStatus": 200,
       "product": "Firefox Quantum",
       "script": "New-FirefoxPackage.ps1",
-      "issue": 85,
+      "issue": null,
       "lastConfirmation": {
+        "at": "2026-12-23T17:00:08Z",
         "reason": "completed",
-        "at": "2026-12-17T08:30:33Z",
-        "issue": 33,
-        "version": "162.0.1"
+        "version": "162.0.2",
+        "issue": 85
       }
     },
     "New-FlameshotPackage.ps1|Flameshot": {
@@ -927,15 +933,21 @@
       "vendor": "GlexEnergy",
       "latestSince": "2026-12-22T04:01:52Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "3.6.0",
-      "packaged": "3.5.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "3.6.0",
+      "packagedSince": "2026-12-23T17:00:10Z",
       "linkResult": "OK",
       "downloadUrl": "https://glex.blob.core.windows.net/glex-build-pipeline/Windows/Setup%20Glex%20Energy%203.6.0.exe",
       "httpStatus": 200,
       "product": "Glex Energy",
       "script": "New-GlexEnergyPackage.ps1",
-      "issue": 88
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-23T17:00:10Z",
+        "reason": "completed",
+        "version": "3.6.0",
+        "issue": 88
+      }
     },
     "New-GoogleEarthPackage.ps1|Earth Pro": {
       "track": "",
@@ -1089,18 +1101,24 @@
       "vendor": "Jam-Software",
       "latestSince": "2026-12-21T10:02:23Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "9.9.2",
-      "packaged": "9.9.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "9.9.2",
+      "packagedSince": "2026-12-23T17:00:07Z",
       "linkResult": "OK",
       "downloadUrl": "https://downloads.jam-software.de/treesize/TreeSize-Setup.exe",
       "httpStatus": 200,
       "product": "TreeSize",
       "script": "New-JamTreeSizePackage.ps1",
-      "issue": 84,
+      "issue": null,
       "contentLength": 44886896,
       "etag": "\"2aceb70-662eddc55e66b\"",
-      "lastModified": "Fri, 18 Dec 2026 19:53:23 GMT"
+      "lastModified": "Fri, 18 Dec 2026 19:53:23 GMT",
+      "lastConfirmation": {
+        "at": "2026-12-23T17:00:07Z",
+        "reason": "completed",
+        "version": "9.9.2",
+        "issue": 84
+      }
     },
     "New-LibreCadPackage.ps1|LibreCAD": {
       "track": "",
@@ -1156,20 +1174,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-22T04:01:52Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "159.0.4402.78",
-      "packaged": "159.0.4402.70",
-      "packagedSince": "2026-12-18T09:35:43Z",
+      "issueVersion": null,
+      "packaged": "159.0.4402.78",
+      "packagedSince": "2026-12-23T17:00:04Z",
       "linkResult": "OK",
       "downloadUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ebc5f4e8-0890-4f7a-9c48-c2bc1da1507f/MicrosoftEdgeEnterpriseX64.msi",
       "httpStatus": 200,
       "product": "Edge (Chromium)",
       "script": "New-MicrosoftEdgePackage.ps1",
-      "issue": 77,
+      "issue": null,
       "lastConfirmation": {
+        "at": "2026-12-23T17:00:04Z",
         "reason": "completed",
-        "issue": 65,
-        "version": "159.0.4402.70",
-        "at": "2026-12-18T09:35:43Z"
+        "version": "159.0.4402.78",
+        "issue": 77
       }
     },
     "New-MinicondaPackage.ps1|MiniConda": {
@@ -1235,15 +1253,21 @@
       "vendor": "M2Team",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "7.0.1935.0",
-      "packaged": "7.0.1882.0",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "7.0.1935.0",
+      "packagedSince": "2026-12-23T17:00:05Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/M2Team/NanaZip/releases/download/7.0.1935.0/NanaZip_7.0.1935.0.msixbundle",
       "httpStatus": 200,
       "product": "NanaZip",
       "script": "New-NanaZipPackage.ps1",
-      "issue": 78
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-23T17:00:05Z",
+        "reason": "completed",
+        "version": "7.0.1935.0",
+        "issue": 78
+      }
     },
     "New-NawisworkFreedomPackage.ps1|Navisworks Freedom": {
       "track": "",
@@ -1710,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798042617&P2=404&P3=2&P4=O%2fEcozc%2fO5x6mVloTlGC3E5jvDKDwUUb8SRs0CdSVzz4qhxxj939dO9acM83e%2fYEwqHjol%2fOSCQhK3pS8CRgfA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798085822&P2=404&P3=2&P4=FX4AwmAUPo6TfIIxb3BJTsdJM0OTkeIGe%2fwQIDtNi73jKkK6X7jNQKzZvq51mcGaVF%2fcnpUSYXNZY91y5FFdJQ%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2050,15 +2074,21 @@
       "vendor": "Strawberry Perl Project",
       "latestSince": "2026-12-21T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "5.42.3.2",
-      "packaged": "5.42.3.1",
-      "packagedSince": "2026-12-10T15:26:41Z",
+      "issueVersion": null,
+      "packaged": "5.42.3.2",
+      "packagedSince": "2026-12-23T17:00:06Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_54232_64bit/strawberry-perl-5.42.3.2-64bit.msi",
       "httpStatus": 200,
       "product": "Strawberry Perl",
       "script": "New-StrawberryPerlPackage.ps1",
-      "issue": 79
+      "issue": null,
+      "lastConfirmation": {
+        "at": "2026-12-23T17:00:06Z",
+        "reason": "completed",
+        "version": "5.42.3.2",
+        "issue": 79
+      }
     },
     "New-SuperPuTTYPackage.ps1|SuperPuTTY": {
       "track": "",
@@ -2114,20 +2144,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-22T10:01:57Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "26334.1708.5530.6563",
-      "packaged": "26334.1703.5459.7547",
-      "packagedSince": "2026-12-17T10:04:47Z",
+      "issueVersion": null,
+      "packaged": "26334.1708.5530.6563",
+      "packagedSince": "2026-12-23T17:00:10Z",
       "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-teamsprovision/lkg/teamsbootstrapper.exe",
       "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsPackageForServer.ps1",
-      "issue": 91,
+      "issue": null,
       "lastConfirmation": {
+        "at": "2026-12-23T17:00:10Z",
         "reason": "completed",
-        "version": "26334.1703.5459.7547",
-        "issue": 54,
-        "at": "2026-12-17T10:04:47Z"
+        "version": "26334.1708.5530.6563",
+        "issue": 91
       }
     },
     "New-TeamViewerPackage.ps1|TeamViewer": {
@@ -2177,18 +2207,24 @@
     "New-TesseractOCRPackage.ps1|Tesseract-OCR": {
       "latestSince": "2026-12-21T04:01:56Z",
       "linkResult": "OK",
-      "issue": 80,
+      "issue": null,
       "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases/download/5.5.6/tesseract-ocr-w64-setup-5.5.6.20261219.exe",
       "latest": "5.5.6.20261219",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-TesseractOCRPackage.ps1",
       "vendor": "Tesseract-OCR community",
       "track": "",
-      "issueVersion": "5.5.6.20261219",
-      "packagedSince": "2026-12-15T00:34:24Z",
+      "issueVersion": null,
+      "packagedSince": "2026-12-23T17:00:06Z",
       "httpStatus": 200,
       "product": "Tesseract-OCR",
-      "packaged": "5.5.3.20260724"
+      "packaged": "5.5.6.20261219",
+      "lastConfirmation": {
+        "at": "2026-12-23T17:00:06Z",
+        "reason": "completed",
+        "version": "5.5.6.20261219",
+        "issue": 80
+      }
     },
     "New-ThunderbirdESRPackage.ps1|Thunderbird ESR": {
       "track": "",
@@ -2366,15 +2402,15 @@
       "vendor": "Microsoft"
     },
     "New-VcRedistPackage.ps1|Visual C++ Redistributable|14.52.37025.0": {
-      "downloadUrl": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "downloadUrl": "https://aka.ms/vc14/vc_redist.x86.exe",
       "linkResult": "OK",
       "firstSeen": "2026-12-16T13:02:02Z",
-      "contentLength": 18863152,
+      "contentLength": 6917368,
       "issueVersion": null,
       "latestSince": "2026-12-16T13:02:02Z",
-      "lastModified": "Fri, 11 Dec 2026 12:05:07 GMT",
+      "lastModified": "Wed, 30 Sep 2026 17:35:07 GMT",
       "httpStatus": 200,
-      "etag": "\"0x66B922F0B9166DBEE0F48B18AC4DEAA2E994FDBF7707AED3833166AE97A22CCA\"",
+      "etag": "\"0x63D114932C797AF3C348A356D19AB08AF7DCAEF4EACD4D08F1D4E6206530EFD0\"",
       "latest": "14.52.37025.0",
       "track": "14.52.37025.0",
       "vendor": "Microsoft",
@@ -2402,15 +2438,15 @@
     },
     "New-VimPackage.ps1|Vim": {
       "track": "",
-      "latest": "9.2.1571",
+      "latest": "9.2.1584",
       "vendor": "Vim",
-      "latestSince": "2026-12-23T04:02:08Z",
+      "latestSince": "2026-12-24T04:01:56Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "9.2.1571",
+      "issueVersion": "9.2.1584",
       "packaged": "9.2.1523",
       "packagedSince": "2026-12-16T12:04:08Z",
       "linkResult": "OK",
-      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1571/gvim_9.2.1571_x64.exe",
+      "downloadUrl": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_x64.exe",
       "httpStatus": 200,
       "product": "Vim",
       "script": "New-VimPackage.ps1",
@@ -2610,20 +2646,20 @@
       "vendor": "Microsoft",
       "latestSince": "2026-12-23T04:02:08Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "1.25.3551.0",
-      "packaged": "1.25.3521.0",
-      "packagedSince": "2026-12-21T10:51:24Z",
+      "issueVersion": null,
+      "packaged": "1.25.3551.0",
+      "packagedSince": "2026-12-23T17:00:11Z",
       "linkResult": "OK",
       "downloadUrl": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle_Windows10_PreinstallKit.zip",
       "httpStatus": 200,
       "product": "Windows Terminal",
       "script": "New-WindowsTerminal.ps1",
-      "issue": 95,
+      "issue": null,
       "lastConfirmation": {
-        "issue": 82,
+        "at": "2026-12-23T17:00:11Z",
         "reason": "completed",
-        "version": "1.25.3521.0",
-        "at": "2026-12-21T10:51:24Z"
+        "version": "1.25.3551.0",
+        "issue": 95
       }
     },
     "New-WingetPackage.ps1|Windows Package Manager (Winget)": {
@@ -2816,8 +2852,8 @@
     "New-AwsCliPackage.ps1": {
       "lastResult": "Fail",
       "muted": false,
-      "brokenIssue": null,
-      "failCount": 1,
+      "brokenIssue": 96,
+      "failCount": 2,
       "failingSince": "2026-12-23T16:01:44Z",
       "lastError": "AWS CLI 2.45.0-credsd-preview: Unexpected version '2.45.0-credsd-preview'; HTTP 404"
     },
