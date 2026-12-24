@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798085822&P2=404&P3=2&P4=FX4AwmAUPo6TfIIxb3BJTsdJM0OTkeIGe%2fwQIDtNi73jKkK6X7jNQKzZvq51mcGaVF%2fcnpUSYXNZY91y5FFdJQ%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798096621&P2=404&P3=2&P4=ZTU%2fjP7mC%2bZ0VYVEFoAsbkDXIvgc8bcv2EdweaXl1LkzFmQRvKZbcRwBMDmCx4Me1fHQA%2bBq1WXMRhThtpiB4w%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2115,9 +2115,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3482,12 +3482,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-24T07:01:57Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
