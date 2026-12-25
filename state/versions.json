@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798183027&P2=404&P3=2&P4=U1nvDEw9PBioSHw%2fwbifFbHmHjItvQK0cKQALIi6d3iL6jdZ0Rbjk%2fvJLILi1hF8MwgJ1pUhgwSwit3wtiE5Hg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798193816&P2=404&P3=2&P4=ESTkAB%2bZtxf53dcACIIhOEoG0IG%2fimbIY6LRdBGpOPcxZuNCwSuDaEw2Weft5fvzffbw03czlyy1bW2PBrqkKA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2115,9 +2115,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3124,12 +3124,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-25T07:02:01Z",
-      "lastError": "The remote server returned an error: (403) Forbidden."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -3280,12 +3280,12 @@
       "failCount": 0
     },
     "New-PcPumpPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-25T10:01:49Z",
+      "lastError": "Cannot index into a null array."
     },
     "New-PDFsamBasicPackage.ps1": {
       "lastResult": "OK",
@@ -3482,12 +3482,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-25T07:02:01Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
