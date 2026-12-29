@@ -219,15 +219,15 @@
     },
     "New-AwsCliPackage.ps1|AWS CLI": {
       "track": "",
-      "latest": "2.44.8",
+      "latest": "2.44.9",
       "vendor": "Amazon",
-      "latestSince": "2026-12-25T20:53:37Z",
+      "latestSince": "2026-12-29T04:01:59Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.44.8",
+      "issueVersion": "2.44.9",
       "packaged": "2.43.6",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.msi",
+      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.9.msi",
       "httpStatus": 200,
       "product": "AWS CLI",
       "script": "New-AwsCliPackage.ps1",
@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798474620&P2=404&P3=2&P4=eMQF%2fmML2xZ0pShPnX0qB%2fCPnBuWkZfvltYpFphFSvMG0ArLjokh8d0cSnpacoPV441PqxRK89AwhgTowl5Zfg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798517827&P2=404&P3=2&P4=ZzQlgvfALyXYiGpKEex2g5zm0a4nLaLBeVxJ%2f81kVAYmL%2fMI9wq5lsjjp6RPLKrLkynsWgYS%2ffO%2fu1Ur%2fL1rPw%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2115,9 +2115,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3484,12 +3484,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-28T16:01:54Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
