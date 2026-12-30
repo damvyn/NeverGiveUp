@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798625815&P2=404&P3=2&P4=ZzKHwVywgcZi1B1XW1Cdn5GvRDaRXO3dfV%2b1qsf3sKVsi86jyofZjykft4NAHB%2fgVskstBsR7BbkAdNl6TrNTw%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798636619&P2=404&P3=2&P4=QndW9qVFwRSiAT17oVxXXx4HWn0zFwBfiag5ZpsbywEVVZI6PwsMaGKndDPXqqbzR9SoicEZ3PMs7KXZoz6hiw%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -1949,9 +1949,9 @@
       "issueVersion": "3.4.34",
       "packaged": "3.4.33",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://product-downloads.atlassian.com/software/sourcetree/windows/ga/SourcetreeEnterpriseSetup_3.4.34.msi",
-      "httpStatus": 403,
+      "httpStatus": 200,
       "product": "Sourcetree",
       "script": "New-SourceTreePackage.ps1",
       "issue": 100
@@ -3088,12 +3088,12 @@
       "failCount": 0
     },
     "New-GoogleEarthPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-30T10:01:50Z",
-      "lastError": "The remote server returned an error: (429) Too Many Requests."
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-GraphvizPackage.ps1": {
       "lastResult": "OK",
@@ -3426,12 +3426,12 @@
       "lastResult": "OK"
     },
     "New-SourceTreePackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 1,
-      "failingSince": "2026-12-30T10:01:50Z",
-      "lastError": "Sourcetree 3.4.34: HTTP 403"
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-SpyderIDE.ps1": {
       "lastResult": "OK",
