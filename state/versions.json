@@ -105,19 +105,19 @@
     },
     "New-AgisoftViewerPackage.ps1|Viewer": {
       "track": "",
-      "latest": "2.3.2",
+      "latest": "2.4.0",
       "vendor": "Agisoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-31T13:01:55Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.4.0",
       "packaged": "2.3.2",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.agisoft.com/viewer_2_3_2_x64.msi",
+      "downloadUrl": "https://download.agisoft.com/viewer_2_4_0_x64.msi",
       "httpStatus": 200,
       "product": "Viewer",
       "script": "New-AgisoftViewerPackage.ps1",
-      "issue": null
+      "issue": 104
     },
     "New-AnacondaPackage.ps1|Anaconda3": {
       "track": "",
@@ -620,19 +620,19 @@
     },
     "New-DeLighterPackage.ps1|Delighter": {
       "track": "",
-      "latest": "2.3.2",
+      "latest": "2.4.0",
       "vendor": "Agisoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-31T13:01:55Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.4.0",
       "packaged": "2.3.2",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.agisoft.com/delighter_2_3_2_x64.msi",
+      "downloadUrl": "https://download.agisoft.com/delighter_2_4_0_x64.msi",
       "httpStatus": 200,
       "product": "Delighter",
       "script": "New-DeLighterPackage.ps1",
-      "issue": null
+      "issue": 105
     },
     "New-DockerDesktopPackage.ps1|Docker Desktop": {
       "track": "",
@@ -1154,19 +1154,19 @@
     },
     "New-MetaShapePackage.ps1|MetaShape": {
       "track": "",
-      "latest": "2.3.2",
+      "latest": "2.4.0",
       "vendor": "Agisoft",
-      "latestSince": "2026-12-10T15:26:41Z",
+      "latestSince": "2026-12-31T13:01:55Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": null,
+      "issueVersion": "2.4.0",
       "packaged": "2.3.2",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://download.agisoft.com/metashape_2_3_2_x64.msi",
+      "downloadUrl": "https://download.agisoft.com/metashape_2_4_0_x64.msi",
       "httpStatus": 200,
       "product": "MetaShape",
       "script": "New-MetaShapePackage.ps1",
-      "issue": null
+      "issue": 106
     },
     "New-MicrosoftEdgePackage.ps1|Edge (Chromium)": {
       "track": "",
@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798712219&P2=404&P3=2&P4=WKpulNCrwICG4dn84HdYoNHCFoafqYB5NVNxJYmd2%2bLLCZF%2fcWtete4H44VEi0XGWHDhvGO2nuUOgJoDZUnwrA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798723025&P2=404&P3=2&P4=MLRalTA6An4iDUaTitynJ%2fScOrPMU8gT6hyZ9Fmg9Bi055FvVdyXy7N39kfPxQHs5IJVPukgx5K43bJKZ6UIUQ%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2115,9 +2115,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "OK",
+      "linkResult": "Fail",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 200,
+      "httpStatus": 404,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -3488,12 +3488,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-31T13:01:55Z",
+      "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
