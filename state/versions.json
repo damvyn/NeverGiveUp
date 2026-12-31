@@ -219,15 +219,15 @@
     },
     "New-AwsCliPackage.ps1|AWS CLI": {
       "track": "",
-      "latest": "2.44.10",
+      "latest": "2.44.11",
       "vendor": "Amazon",
-      "latestSince": "2026-12-30T04:01:45Z",
+      "latestSince": "2026-12-31T04:01:51Z",
       "firstSeen": "2026-12-10T15:26:41Z",
-      "issueVersion": "2.44.10",
+      "issueVersion": "2.44.11",
       "packaged": "2.43.6",
       "packagedSince": "2026-12-10T15:26:41Z",
       "linkResult": "OK",
-      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.10.msi",
+      "downloadUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.44.11.msi",
       "httpStatus": 200,
       "product": "AWS CLI",
       "script": "New-AwsCliPackage.ps1",
@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798647416&P2=404&P3=2&P4=k3gOroXOAjV4hq0oS5OA6TpVzDgjijkHDV5MC2li3ZMvwvASMOkYtwl6s1yPaeddSXD%2fdJCUcBbH%2bqxeOYDaKg%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798690616&P2=404&P3=2&P4=SFtONijtgltxITW6J7SiG8AyoEfp%2biFy%2fTHo%2fHwYMNNbM1SfDjzJz%2fBMaICQR3wfw7YAA5hbPYK0JF4BLfSpWA%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -2115,9 +2115,9 @@
       "issueVersion": null,
       "packaged": "1.8.00.27654",
       "packagedSince": "2026-12-10T15:26:41Z",
-      "linkResult": "Fail",
+      "linkResult": "OK",
       "downloadUrl": "https://statics.teams.cdn.office.net/production-windows-x64/1.8.00.27654/Teams_windows_x64.msi",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "product": "Teams",
       "script": "New-TeamsClassicPackage.ps1",
       "issue": null
@@ -2755,19 +2755,19 @@
       "lastModified": "Mon, 30 Nov 2026 04:11:45 GMT"
     },
     "New-ZoteroPackage.ps1|Zotero": {
-      "downloadUrl": "https://download.zotero.org/client/release/11.0/Zotero-11.0_x64_setup.exe",
+      "downloadUrl": "https://download.zotero.org/client/release/11.0.1/Zotero-11.0.1_x64_setup.exe",
       "track": "",
-      "issue": null,
+      "issue": 102,
       "packaged": "11.0",
       "httpStatus": 200,
-      "latestSince": "2026-12-23T16:01:44Z",
+      "latestSince": "2026-12-31T04:01:51Z",
       "vendor": "Scholarship",
       "script": "New-ZoteroPackage.ps1",
       "product": "Zotero",
-      "latest": "11.0",
+      "latest": "11.0.1",
       "packagedSince": "2026-12-23T16:01:44Z",
       "linkResult": "OK",
-      "issueVersion": null,
+      "issueVersion": "11.0.1",
       "firstSeen": "2026-12-23T16:01:44Z"
     }
   },
@@ -3128,12 +3128,12 @@
       "failCount": 0
     },
     "New-InkscapePackage.ps1": {
-      "lastResult": "OK",
+      "lastResult": "Fail",
       "muted": false,
       "brokenIssue": null,
-      "failCount": 0,
-      "failingSince": null,
-      "lastError": null
+      "failCount": 1,
+      "failingSince": "2026-12-31T04:01:51Z",
+      "lastError": "The remote server returned an error: (429) Too Many Requests."
     },
     "New-JamTreeSizeFreePackage.ps1": {
       "lastResult": "OK",
@@ -3488,12 +3488,12 @@
       "failCount": 0
     },
     "New-TeamsClassicPackage.ps1": {
-      "lastResult": "Fail",
+      "lastResult": "OK",
       "muted": false,
-      "brokenIssue": 101,
-      "failCount": 2,
-      "failingSince": "2026-12-30T07:01:53Z",
-      "lastError": "Teams 1.8.00.27654: HTTP 404"
+      "brokenIssue": null,
+      "failCount": 0,
+      "failingSince": null,
+      "lastError": null
     },
     "New-TeamsPackage.ps1": {
       "lastResult": "OK",
