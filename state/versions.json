@@ -1734,7 +1734,7 @@
       "latestSince": "2026-12-17T04:02:15Z",
       "linkResult": "OK",
       "issue": 50,
-      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798777018&P2=404&P3=2&P4=R%2fIbfLS34sqqsUSrpvF1ySrD2f3y4umPrXIKv9ld1LV8CXEoTWZEVWmO8P735KvsdLy9kJFTWuCl6RnHbxlfqA%3d%3d",
+      "downloadUrl": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/87189ff1-8705-4649-9eb6-6b8f54b624bd?P1=1798787810&P2=404&P3=2&P4=TrCzWfE%2bRwaqpi23dQxCHt7eY56j%2fSxctFKZhIKmMkFivyTGCQWCCWyPnZ7U4Bv3L8YKcJcU3TyghNsAitS%2bKw%3d%3d",
       "latest": "7.17.394.0",
       "firstSeen": "2026-12-15T00:34:24Z",
       "script": "New-ProarcPackage.ps1",
@@ -3490,8 +3490,8 @@
     "New-TeamsClassicPackage.ps1": {
       "lastResult": "Fail",
       "muted": false,
-      "brokenIssue": null,
-      "failCount": 1,
+      "brokenIssue": 107,
+      "failCount": 2,
       "failingSince": "2027-01-01T04:01:53Z",
       "lastError": "Teams 1.8.00.27654: HTTP 404"
     },
